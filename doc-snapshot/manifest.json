@@ -1,0 +1,365 @@
+{
+  "schema": 1,
+  "docsRoot": "https://docs.copilotkit.ai/vue/deepagents",
+  "syncedAt": "2026-11-12T19:33:17.721Z",
+  "note": "Fetched by appending .md to each doc URL. 404 slugs are listed under missing.",
+  "missing": {
+    "/vue/deepagents/generative-ui/declarative": "404 (sidebar group, not a page)",
+    "/vue/deepagents/generative-ui/open-ended": "404 (sidebar group, not a page)",
+    "/vue/deepagents/model-selection": "404 — linked from /vue/deepagents/built-in-agent",
+    "/vue/deepagents/advanced-configuration": "404 — linked from docs",
+    "/vue/deepagents/server-tools": "404",
+    "/vue/deepagents/mcp-servers": "404",
+    "/vue/deepagents/threads": "308 -> /vue/deepagents/AG-UI-Streams"
+  },
+  "pages": {
+    "/vue/deepagents/AG-UI-Streams": {
+      "file": "AG-UI-Streams.md",
+      "sha256": "1b123d6cdb5d6dcc0490f58f6aa2840824f59314313b9f67dcd776cc513d2072",
+      "bytes": 11968,
+      "lines": 217
+    },
+    "/vue/deepagents/auth": {
+      "file": "auth.md",
+      "sha256": "0ee5e90c8aebabfa1eabf22a0c8d0b2541145633a39fb89cf7cf3fe7d10d6257",
+      "bytes": 19071,
+      "lines": 378
+    },
+    "/vue/deepagents/backend/ag-ui": {
+      "file": "backend_ag-ui.md",
+      "sha256": "827b97f4079bd86e3508df43e4f244973f573c5f2b55599c6c20385a397a0a62",
+      "bytes": 2623,
+      "lines": 74
+    },
+    "/vue/deepagents/backend/agent-runner": {
+      "file": "backend_agent-runner.md",
+      "sha256": "73db682827badc5c26b6b0c2fead3c754b3a897538057dfc55f24448bf51f5e0",
+      "bytes": 14612,
+      "lines": 274
+    },
+    "/vue/deepagents/backend/copilot-runtime": {
+      "file": "backend_copilot-runtime.md",
+      "sha256": "bd2ef8413250aedacfbd8fbd71a3bf4500a20cab5bb5944ab88e2549a2edac7b",
+      "bytes": 19488,
+      "lines": 427
+    },
+    "/vue/deepagents/backend/custom-ag-ui-agent": {
+      "file": "backend_custom-ag-ui-agent.md",
+      "sha256": "1a92085651429651328deaa4e3f130639a90a8c5bce85336b889a53ba84b06f6",
+      "bytes": 7992,
+      "lines": 212
+    },
+    "/vue/deepagents/backend/custom-agent": {
+      "file": "backend_custom-agent.md",
+      "sha256": "403d46f9bf5764b85528b698a76985594088a49355e5d41b2b77cffd4dddf9cd",
+      "bytes": 18025,
+      "lines": 556
+    },
+    "/vue/deepagents/backend/message-history": {
+      "file": "backend_message-history.md",
+      "sha256": "c14a9089b458688051721f6c36869e2cd8ed08bc3860e2cb092a0e63d386d84a",
+      "bytes": 14891,
+      "lines": 359
+    },
+    "/vue/deepagents/backend/runtime-endpoints": {
+      "file": "backend_runtime-endpoints.md",
+      "sha256": "40c6752f41596706c2b77df3e6a702898049f7f0e14bc456b956f097e61a189e",
+      "bytes": 26800,
+      "lines": 637
+    },
+    "/advanced-configuration": {
+      "file": "bia_advanced-configuration.md",
+      "sha256": "a57d049cd318696001e9cf343794921f0c9dcc4b2a774be7c1c9acceeee8c818",
+      "bytes": 9077,
+      "lines": 188
+    },
+    "/mcp-servers": {
+      "file": "bia_mcp-servers.md",
+      "sha256": "bc292ba441937d59ac7f4824a16c462376f183edcbe81cc324755a8fdec8ac59",
+      "bytes": 7634,
+      "lines": 239
+    },
+    "/model-selection": {
+      "file": "bia_model-selection.md",
+      "sha256": "4dadb920c17daa67d9516572c428621137009914e2fdbe7aab4959dba8a48ad6",
+      "bytes": 9477,
+      "lines": 278
+    },
+    "/built-in-agent": {
+      "file": "bia_root.md",
+      "sha256": "bf5056fcad1a59ca5cfbc736519cca1d35b1b2146fb324deea2bbad52d369554",
+      "bytes": 2844,
+      "lines": 45
+    },
+    "/server-tools": {
+      "file": "bia_server-tools.md",
+      "sha256": "615cd6c98ff050c37a93e080ee90cd0255c5e8d8ff0a0e5522b617d9f0b203d0",
+      "bytes": 7518,
+      "lines": 204
+    },
+    "/vue/deepagents/built-in-agent": {
+      "file": "built-in-agent.md",
+      "sha256": "4b889cec09e1eb39498448fd77f068ba032c7b7ecd014cc38b0f2c4b27bcdc35",
+      "bytes": 1051,
+      "lines": 10
+    },
+    "/vue/deepagents/custom-look-and-feel/headless-ui": {
+      "file": "custom-look-and-feel_headless-ui.md",
+      "sha256": "5c13d0d1af89fa178fed9570f9a897abeff3b22acd9880f539c91f272540f91a",
+      "bytes": 7206,
+      "lines": 195
+    },
+    "/vue/deepagents/custom-look-and-feel/slots": {
+      "file": "custom-look-and-feel_slots.md",
+      "sha256": "992430bb56a5ab1d285cfae290b94341e89d1e3a910166d582a705103c1db89e",
+      "bytes": 8806,
+      "lines": 270
+    },
+    "/vue/deepagents/frontend-tools": {
+      "file": "frontend-tools.md",
+      "sha256": "c039a209fbfeae2f5121070e825d0a25f39f21b5466a89185fd69365b47a903d",
+      "bytes": 3136,
+      "lines": 76
+    },
+    "/vue/deepagents/generative-ui": {
+      "file": "generative-ui.md",
+      "sha256": "5e7ee00bc128cd76086ed9c8634ea914e6205b6e09761a9ccccae11557665b84",
+      "bytes": 948,
+      "lines": 17
+    },
+    "/vue/deepagents/generative-ui/a2ui": {
+      "file": "generative-ui_a2ui.md",
+      "sha256": "c52a58d7e420cbd3b43f3dd2f9905ab3ac7414ed3984edccbd5d9f09ea4842e2",
+      "bytes": 3373,
+      "lines": 78
+    },
+    "/vue/deepagents/generative-ui/a2ui/dynamic-schema": {
+      "file": "generative-ui_a2ui_dynamic-schema.md",
+      "sha256": "aa29248294ca7141f4c84bcdc109a8fad57a63dd714e6c24ed8538001aa08491",
+      "bytes": 3241,
+      "lines": 74
+    },
+    "/vue/deepagents/generative-ui/a2ui/fixed-schema": {
+      "file": "generative-ui_a2ui_fixed-schema.md",
+      "sha256": "492456b1e8247b091f6e95611b80bc9bacdab8afc21d4cafc5c7d36558c5bd02",
+      "bytes": 4322,
+      "lines": 135
+    },
+    "/vue/deepagents/generative-ui/components": {
+      "file": "generative-ui_components.md",
+      "sha256": "30781f5524e0f530bfdec7774572cbce7716bfdcedd572462adf96bdbf1de420",
+      "bytes": 33597,
+      "lines": 795
+    },
+    "/vue/deepagents/generative-ui/components/catalogs": {
+      "file": "generative-ui_components_catalogs.md",
+      "sha256": "6b6e46508c7dca31858c14dc6a7ffc6c98adff85d8064cc01905e08f6f529e34",
+      "bytes": 23833,
+      "lines": 520
+    },
+    "/vue/deepagents/generative-ui/components/from-a2ui": {
+      "file": "generative-ui_components_from-a2ui.md",
+      "sha256": "99aebd0fe4c8fc23e1e4234bf4517a20c013ac8f6dd967431e3632fdfb98e205",
+      "bytes": 16696,
+      "lines": 279
+    },
+    "/vue/deepagents/generative-ui/components/markdown-mode": {
+      "file": "generative-ui_components_markdown-mode.md",
+      "sha256": "7308bd4c2fbd700f912d0cfe5bf54d2bbcb07857d10a2f9f93ddbbe859718eb5",
+      "bytes": 8747,
+      "lines": 188
+    },
+    "/vue/deepagents/generative-ui/components/standard-catalog": {
+      "file": "generative-ui_components_standard-catalog.md",
+      "sha256": "a781884bdc6cc3f4b30ee05f9547b7969332f83607e7bd7ffd57bdd4fd23ad10",
+      "bytes": 16178,
+      "lines": 238
+    },
+    "/vue/deepagents/generative-ui/components/state-and-actions": {
+      "file": "generative-ui_components_state-and-actions.md",
+      "sha256": "98d04ea81d41cbd39d242cec044ce05be8f236f5ed2d20e08290ab5968a1a7b6",
+      "bytes": 23527,
+      "lines": 556
+    },
+    "/vue/deepagents/generative-ui/components/surfaces": {
+      "file": "generative-ui_components_surfaces.md",
+      "sha256": "2995f66f2557d66eed79b7c70124195261d188582623f1fb55fd6b4c8b26f121",
+      "bytes": 21272,
+      "lines": 427
+    },
+    "/vue/deepagents/generative-ui/components/theming": {
+      "file": "generative-ui_components_theming.md",
+      "sha256": "960c1c121d56a71855fe132ea250db52be64724e69a3c2189a6ae56878850ff0",
+      "bytes": 6806,
+      "lines": 203
+    },
+    "/vue/deepagents/generative-ui/components/transports": {
+      "file": "generative-ui_components_transports.md",
+      "sha256": "e7b969938a608d34cabe1f801a7e05f4bd3950cf627634235f1291a62e25ddf3",
+      "bytes": 5162,
+      "lines": 139
+    },
+    "/vue/deepagents/generative-ui/hashbrown": {
+      "file": "generative-ui_hashbrown.md",
+      "sha256": "3b26a6fbe72ea11c475fc7ffdadc6bd2e6c102c65d59fa04b5773d70de2593a1",
+      "bytes": 11958,
+      "lines": 355
+    },
+    "/vue/deepagents/generative-ui/json-render": {
+      "file": "generative-ui_json-render.md",
+      "sha256": "366f2535e67e6159c944eb7e6c3f80573b54877a1d987026ca01b80eff830074",
+      "bytes": 9592,
+      "lines": 265
+    },
+    "/vue/deepagents/generative-ui/mcp-apps": {
+      "file": "generative-ui_mcp-apps.md",
+      "sha256": "a56ae2f57bffbfdd5959094850de7ba2284895815ad13cd3fe7df5c3d2ff6ee6",
+      "bytes": 5472,
+      "lines": 155
+    },
+    "/vue/deepagents/generative-ui/open-generative-ui": {
+      "file": "generative-ui_open-generative-ui.md",
+      "sha256": "e9da753e6adda186e9cb0bd7253dafac0e2ce8e6eb51255c7757a9eb4a6c7106",
+      "bytes": 11794,
+      "lines": 298
+    },
+    "/vue/deepagents/generative-ui/state-rendering": {
+      "file": "generative-ui_state-rendering.md",
+      "sha256": "fb1fafa286a38412d1c52cecdf417dc9b7b211aad08261a99d864d80b8c0ad86",
+      "bytes": 5821,
+      "lines": 156
+    },
+    "/vue/deepagents/generative-ui/tool-based": {
+      "file": "generative-ui_tool-based.md",
+      "sha256": "d931e95dd2eedd0d1cad7a8a4358077635d6207cdab1042b4e05ccf668b416fb",
+      "bytes": 3477,
+      "lines": 84
+    },
+    "/vue/deepagents/generative-ui/tool-rendering": {
+      "file": "generative-ui_tool-rendering.md",
+      "sha256": "5d8cf6a28ed0a25e640bb192524a0bc41a3ae279b3267e2c4c053bcd7e1d487f",
+      "bytes": 6463,
+      "lines": 164
+    },
+    "/vue/deepagents/headless-threads": {
+      "file": "headless-threads.md",
+      "sha256": "ec08f9db5e381fa28c832f82d5c5b1a4e55d4c84eae09cb92d96143ad4dc8d0b",
+      "bytes": 7580,
+      "lines": 182
+    },
+    "/vue/deepagents/human-in-the-loop": {
+      "file": "human-in-the-loop.md",
+      "sha256": "106b451568ba0728213c3a3fbf0c4f791ea050c1437bb71081770d4c69bb2b7b",
+      "bytes": 4070,
+      "lines": 80
+    },
+    "/vue/deepagents/human-in-the-loop/governed-actions": {
+      "file": "human-in-the-loop_governed-actions.md",
+      "sha256": "6108b33ad1000801d9062b0cd869240c294ad278ee202eaae810db0217a636ac",
+      "bytes": 8125,
+      "lines": 247
+    },
+    "/vue/deepagents/human-in-the-loop/headless": {
+      "file": "human-in-the-loop_headless.md",
+      "sha256": "9df2eb5e5ec5a40d90f1f79121d205ff822721b569595566d54b9b27e672d6bc",
+      "bytes": 2113,
+      "lines": 55
+    },
+    "/vue/deepagents/human-in-the-loop/useInterrupt": {
+      "file": "human-in-the-loop_useInterrupt.md",
+      "sha256": "dbbb8130692d29f63d62201bc3239724656755966d839c180207502d832f1800",
+      "bytes": 5190,
+      "lines": 127
+    },
+    "/vue/deepagents/inspector": {
+      "file": "inspector.md",
+      "sha256": "c1d8e9d8c0ff7a00d6f40b998833bc9806017463836f20799b8ab52f910504ec",
+      "bytes": 21009,
+      "lines": 363
+    },
+    "/vue/deepagents/multi-agent/subagents": {
+      "file": "multi-agent_subagents.md",
+      "sha256": "16423de878d940c0d871a11fa3550ef9c79d61641adc8d6e21afe858a088ac13",
+      "bytes": 16419,
+      "lines": 442
+    },
+    "/vue/deepagents/prebuilt-components": {
+      "file": "prebuilt-components.md",
+      "sha256": "a726aea19ed6412af2ed22cef434e738a61f04c961fd01c68f2970e2a6b64974",
+      "bytes": 2757,
+      "lines": 70
+    },
+    "/vue/deepagents/prebuilt-components/chat-controls": {
+      "file": "prebuilt-components_chat-controls.md",
+      "sha256": "970eb2f4aae93d45218c5542cf0bc6ab3e2ecfde516b390e1d0bc9a5dff9f709",
+      "bytes": 2547,
+      "lines": 77
+    },
+    "/vue/deepagents/prebuilt-components/chat": {
+      "file": "prebuilt-components_chat.md",
+      "sha256": "231a71a76d8e83f0188e21ce39c1569fcbcf1369e78a1a4f6acbe202ce634afd",
+      "bytes": 2231,
+      "lines": 57
+    },
+    "/vue/deepagents/prebuilt-components/copilot-threads-drawer": {
+      "file": "prebuilt-components_copilot-threads-drawer.md",
+      "sha256": "987dcd7391c17ebcd9a6ddd59763eea8b3bb9131d7cb7939ca3d2acf5add4187",
+      "bytes": 10467,
+      "lines": 243
+    },
+    "/vue/deepagents/prebuilt-components/popup": {
+      "file": "prebuilt-components_popup.md",
+      "sha256": "1d8fbe7b0c83000dba32f33431a0c6b82745dd85a95b7c1f00078ccf933d3d17",
+      "bytes": 1497,
+      "lines": 46
+    },
+    "/vue/deepagents/prebuilt-components/sidebar": {
+      "file": "prebuilt-components_sidebar.md",
+      "sha256": "51c25d7ff803a3970ffb12a199655e40277c673a214beae18d5a24166399572f",
+      "bytes": 1685,
+      "lines": 49
+    },
+    "/vue/deepagents/programmatic-control": {
+      "file": "programmatic-control.md",
+      "sha256": "98cdd2713a945f7f9cb00e98470a4c9cd5758ab3ad5792d7bf1392b89ae2bc73",
+      "bytes": 4860,
+      "lines": 127
+    },
+    "/vue/deepagents/quickstart": {
+      "file": "quickstart.md",
+      "sha256": "c18561cd09dc7db7ef816de6392a4d7e5c244fac9c15a0da44d6704ad58d8571",
+      "bytes": 8231,
+      "lines": 201
+    },
+    "/vue/deepagents/shared-state": {
+      "file": "shared-state.md",
+      "sha256": "0039e33e03d1538b664d061bbfbe5eaf515caede853de129b6f6cd650558fe94",
+      "bytes": 7830,
+      "lines": 208
+    },
+    "/vue/deepagents/shared-state/agent-readonly": {
+      "file": "shared-state_agent-readonly.md",
+      "sha256": "9a115d195c062b0a6d49ed06889e8a758f07b581183a315609fd9f8f0530bcac",
+      "bytes": 3465,
+      "lines": 77
+    },
+    "/vue/deepagents/shared-state/rendering-in-app": {
+      "file": "shared-state_rendering-in-app.md",
+      "sha256": "f7dffe872ea09d4f0df982939975a718f301a10a56e846e0595cc8853ffb9765",
+      "bytes": 5189,
+      "lines": 128
+    },
+    "/vue/deepagents/shared-state/streaming": {
+      "file": "shared-state_streaming.md",
+      "sha256": "194823659a7a4cd87ff06d5f6f842491a207e3708b77a6a24a234dfb6146b633",
+      "bytes": 6622,
+      "lines": 170
+    },
+    "/vue/deepagents/threads-lifecycle": {
+      "file": "threads-lifecycle.md",
+      "sha256": "c6c69ee21b23f3ece06451d71134eb6d80c089747635f4cf3e2537f1d5a4fe47",
+      "bytes": 10666,
+      "lines": 206
+    }
+  }
+}

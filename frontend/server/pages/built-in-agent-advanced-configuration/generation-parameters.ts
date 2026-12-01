@@ -1,0 +1,20 @@
+// Advanced Configuration — https://docs.copilotkit.ai/advanced-configuration
+// Verbatim snippet. The page prints it with no imports; the import line and
+// the export line are harness glue.
+import { BuiltInAgent } from "@copilotkit/runtime/v2"; // harness: missing on the page
+//#region generation-parameters
+const agent = new BuiltInAgent({
+  model: "openai:gpt-6-luna",
+  temperature: 0.7,        // Creativity (0 = deterministic, 1+ = creative)
+  topP: 0.9,               // Nucleus sampling
+  topK: 40,                // Top-K sampling (provider-dependent)
+  maxOutputTokens: 4096,   // Maximum tokens in the response
+  presencePenalty: 0.1,    // Penalize repeated topics
+  frequencyPenalty: 0.1,   // Penalize repeated tokens
+  stopSequences: ["END"],  // Stop generation at these sequences
+  seed: 42,                // Deterministic output (provider-dependent)
+  maxRetries: 3,           // Retry on transient failures
+});
+//#endregion
+
+export { agent }; // harness: the page exports nothing

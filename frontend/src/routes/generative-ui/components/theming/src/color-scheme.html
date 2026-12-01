@@ -1,0 +1,11 @@
+<!-- Theming — "Dark mode", Vue tab, index.html, verbatim. Not applied: the harness's index.html is shared. Demo.vue's dark toggle sets the same `dark` class on <html>. -->
+<head>
+  <script>
+    (() => {
+      const media = matchMedia("(prefers-color-scheme: dark)");
+      const apply = () => document.documentElement.classList.toggle("dark", media.matches);
+      apply();
+      media.addEventListener("change", apply);
+    })();
+  </script>
+</head>

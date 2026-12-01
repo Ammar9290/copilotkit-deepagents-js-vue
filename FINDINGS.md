@@ -1,0 +1,29 @@
+# Findings: CopilotKit docs, Deep Agents (JavaScript) + Vue
+
+Open doc defects for https://docs.copilotkit.ai/vue/deepagents (Vue selected, agent built with LangChain Deep Agents in TypeScript), found by following each page verbatim in this harness. Statuses come from the team QA doc. Numbers are stable IDs (code cites `FINDINGS.md #N`); gaps are removed findings.
+
+Stack: `@copilotkit/vue` 1.90.2, `@copilotkit/runtime` 1.90.2, `@copilotkit/sdk-js` 1.90.2, `deepagents` 1.17.1, `@langchain/langgraph` 1.7.5, `@langchain/langgraph-cli` 1.8.1, `vue` 3.5.46, Vite 7 · every agent on `gpt-6-luna` · Node 24.19.0, npm 11.17.0 · Microsoft Windows 11 Pro · docs https://docs.copilotkit.ai/vue/deepagents, snapshot 2026-11-12 in `doc-snapshot/`. CI installs npm `latest` CopilotKit each run.
+
+## Dev blockers (seen with `vite` and normal use of the page)
+
+### [HITL Overview](https://docs.copilotkit.ai/vue/deepagents/human-in-the-loop)
+- **#1** The page's TypeScript `interrupt()` agent works on the wire, but the frontend that answers it is React-only. **Result:** in a Vue chat the question never appears and the run stalls. (Team QA doc: ❌.)
+
+### [Pausing the Agent for Input](https://docs.copilotkit.ai/vue/deepagents/human-in-the-loop/useInterrupt)
+- **#2** The picker renders, but every Vue `resolve` sends an object while the page's agent stores a string (`agentName`). **Error:** resume ends in `RUN_ERROR` "Expected string, received object". The matching frontend step is React-only and `lookupUserDepartment` is undefined. (Team QA doc: ❌.)
+
+### [Headless Interrupts](https://docs.copilotkit.ai/vue/deepagents/human-in-the-loop/headless)
+- **#3** The page prints no backend for the interrupt it resolves. **Result:** Approve against a borrowed agent ends in `RUN_ERROR`; Cancel only dismisses the panel. (Team QA doc: ❌.)
+
+### [Sub-agents](https://docs.copilotkit.ai/vue/deepagents/multi-agent/subagents)
+- **#4** The page says the feature is "Not available for Langchain DeepAgents yet" and prints no code; its text still points at an excerpt and "tool code below" that do not exist. (Team QA doc: ❌.)
+
+## Minor notes
+- Quickstart: the page registers a `BuiltInAgent` and never wires a Deep Agent; the Deep Agent connection (`LangGraphAgent` → LangGraph JS dev server, `frontend/server/lib/deep-agent.ts`) comes from the React Deep Agents Quickstart.
+- Programmatic Control: the page's App renders only Run/Stop, so the run is visible only through the harness's log panel (status from the source harness, not the team doc).
+- Threads pages need a CopilotKit Intelligence key (`CPK_INTELLIGENCE_API_KEY`, `frontend/.env`); the drawer's `public-license-key="ck_pub_..."` is the doc's literal placeholder.
+- Model: the Deep Agent graphs default to `gpt-6-luna` (`OPENAI_MODEL`, `backend/src/shared.ts`; CHANGED: user's instruction, doc: `gpt-4o` from the React Quickstart).
+- HARNESS: ports remapped (Vite 5210, doc 5173 via `--port`; runtime 8611, doc 8200 via `RUNTIME_PORT`, and the Quickstart's absolute `runtime-url`; LangGraph 8612, doc 8123 via `--port` / `LANGGRAPH_DEPLOYMENT_URL`).
+
+## Build-only (`vue-tsc` / `vite build`)
+- `vue-tsc --noEmit -p tsconfig.app.json` reports 58 type errors in verbatim doc code; `vite build` succeeds.

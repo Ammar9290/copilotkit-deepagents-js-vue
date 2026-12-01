@@ -1,0 +1,36 @@
+[
+  { "id": "root", "component": "Column", "children": { "componentId": "flight-card", "path": "/flights" } },
+  { "id": "flight-card", "component": "Card", "child": "card-body" },
+  { "id": "card-body", "component": "Column", "children": ["card-header", "route-line", "times-line", "status-line", "book-button"] },
+  { "id": "card-header", "component": "Row", "justify": "spaceBetween", "align": "center", "children": ["airline-name", "price-text"] },
+  { "id": "airline-name", "component": "Text", "variant": "h4", "text": { "path": "airline" } },
+  { "id": "price-text", "component": "Text", "variant": "h4", "text": { "path": "price" } },
+  { "id": "route-line", "component": "Row", "children": ["flight-number", "origin-text", "arrow-text", "destination-text", "date-text"] },
+  { "id": "flight-number", "component": "Text", "variant": "caption", "text": { "path": "flightNumber" } },
+  { "id": "origin-text", "component": "Text", "text": { "path": "origin" } },
+  { "id": "arrow-text", "component": "Text", "text": "→" },
+  { "id": "destination-text", "component": "Text", "text": { "path": "destination" } },
+  { "id": "date-text", "component": "Text", "variant": "caption", "text": { "path": "date" } },
+  { "id": "times-line", "component": "Row", "children": ["departure-text", "dash-text", "arrival-text", "duration-text"] },
+  { "id": "departure-text", "component": "Text", "text": { "path": "departureTime" } },
+  { "id": "dash-text", "component": "Text", "text": "–" },
+  { "id": "arrival-text", "component": "Text", "text": { "path": "arrivalTime" } },
+  { "id": "duration-text", "component": "Text", "variant": "caption", "text": { "path": "duration" } },
+  { "id": "status-line", "component": "Text", "variant": "caption", "text": { "path": "status" } },
+  {
+    "id": "book-button",
+    "component": "Button",
+    "child": "book-label",
+    "variant": "primary",
+    "action": {
+      "event": {
+        "name": "book_flight",
+        "context": {
+          "flightNumber": { "path": "flightNumber" },
+          "price": { "path": "price" }
+        }
+      }
+    }
+  },
+  { "id": "book-label", "component": "Text", "text": "Book" }
+]
