@@ -398,7 +398,7 @@
    "status": "N/A",
    "findings": [],
    "notes": [
-    "Not tested: the team doc has no Deep Agents (JS) result and this harness has no route for it (not built, not filmed)."
+    "Not tested: the team doc has no Deep Agents (JS) result. Route /webmcp added 2026-12-02 (doc code verbatim, searchOrders stand-in ADDED); not probed, not filmed."
    ],
    "links": []
   },

@@ -202,7 +202,19 @@ export const PAGES = definePages([
     "startLine": 2,
     "endLine": 48,
     "prompt": "Apply a 25% discount to customer Acme Corp."
-  }
+  },
+  {
+    "id": "webmcp",
+    "name": "WebMCP",
+    "videoName": "WebMCP",
+    "docPath": "webmcp",
+    "route": "webmcp",
+    "ideFile": "frontend/src/routes/webmcp/components/OrderSearch.vue",
+    "startLine": 3,
+    "endLine": 24,
+    "extraTabs": [{ "filePath": "frontend/src/routes/webmcp/webmcp.ts", "startLine": 3, "endLine": 26 }],
+    "prompt": "Search my open orders"
+  },
 ]);
 
 export const SKIP_RECORDING: Record<string, string> = {

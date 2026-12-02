@@ -440,6 +440,17 @@ export const NAV: NavGroup[] = [
           "Verified: 'Show me only sev1 incidents' makes the agent call the browser tool filter_incidents and the 'Current filter' label changes to sev1. The page prints no backend; the Deep Agent is harness-written.",
         noTsBackend: true,
       },
+      {
+        // ADDED: WebMCP (tracked page, route added 2026-12-02)
+        path: "/webmcp",
+        hasDemo: true,
+        title: "WebMCP",
+        docPath: "/vue/deepagents/webmcp",
+        summary: "A frontend tool mirrored onto document.modelContext for browser agents.",
+        status: "not-started",
+        statusNote: "Status from assignment.json (N/A); route added, not probed.",
+        noTsBackend: true,
+      },
     ],
   },
   {
