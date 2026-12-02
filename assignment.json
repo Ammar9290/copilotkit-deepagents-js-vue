@@ -23,7 +23,7 @@
    "kind": "quickstart",
    "group": "Quickstart",
    "docPath": "quickstart",
-   "reachable": "sidebar",
+   "reachable": "in-content",
    "status": "✅",
    "findings": [],
    "notes": [
@@ -99,7 +99,7 @@
    "kind": "guide",
    "group": "Chat",
    "docPath": "programmatic-control",
-   "reachable": "sidebar",
+   "reachable": "none",
    "status": "✅",
    "findings": [],
    "notes": [
@@ -514,14 +514,15 @@
    "kind": "guide",
    "group": "Backend",
    "docPath": "auth",
-   "reachable": "sidebar",
+   "reachable": "none",
    "status": "N/A",
    "excluded": "Backend sidebar section (QA-RULES §9)",
    "findings": [],
    "notes": [
     "Not tested: Backend section (QA-RULES §9). Route kept in the app."
    ],
-   "links": []
+   "links": [],
+   "retired": "doc page removed 2026-12-02"
   }
  ]
 }

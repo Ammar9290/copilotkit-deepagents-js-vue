@@ -205,4 +205,6 @@ export const PAGES = definePages([
   }
 ]);
 
-export const SKIP_RECORDING: Record<string, string> = {};
+export const SKIP_RECORDING: Record<string, string> = {
+  "programmatic-control": "Doc page no longer linked from sidebar or any page (reachable: none, 2026-12-02)",
+};

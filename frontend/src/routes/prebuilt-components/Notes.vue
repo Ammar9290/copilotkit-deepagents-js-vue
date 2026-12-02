@@ -41,7 +41,7 @@ const sources: SourceRef[] = [
   { title: "App.vue — Drop-in chat (root + CopilotChat pages)", file: "frontend/src/routes/prebuilt-components/App.vue", region: "prebuilt-chat-app" },
   { title: "App.vue — CopilotSidebar page (here SidebarApp.vue)", file: "frontend/src/routes/prebuilt-components/SidebarApp.vue", region: "prebuilt-sidebar-app" },
   { title: "App.vue — CopilotPopup page (here PopupApp.vue)", file: "frontend/src/routes/prebuilt-components/PopupApp.vue", region: "prebuilt-popup-app" },
-  { title: "StarterSuggestions.vue — harness (the page prints no code)", file: "frontend/src/routes/prebuilt-components/StarterSuggestions.vue", region: "starter-suggestions" },
+  { title: "StarterSuggestions.vue — the printed call (wrapper: harness)", file: "frontend/src/routes/prebuilt-components/StarterSuggestions.vue", region: "starter-suggestions" },
   { title: "App.vue — Chat controls, toggle-button slot (here PopupToggle.vue)", file: "frontend/src/routes/prebuilt-components/PopupToggle.vue", region: "chat-controls-toggle" },
   { title: "ChatWithFeedback.vue — Chat controls", file: "frontend/src/routes/prebuilt-components/ChatWithFeedback.vue", region: "chat-controls-feedback" },
   { title: "Runtime — my-agent + default → sample_agent (harness)", file: "frontend/server/runtimes/prebuilt-components.ts", region: "prebuilt-components-runtime" },

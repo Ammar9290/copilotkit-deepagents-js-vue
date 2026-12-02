@@ -27,3 +27,9 @@ Stack: `@copilotkit/vue` 1.90.2, `@copilotkit/runtime` 1.90.2, `@copilotkit/sdk-
 
 ## Build-only (`vue-tsc` / `vite build`)
 - `vue-tsc --noEmit -p tsconfig.app.json` reports 58 type errors in verbatim doc code; `vite build` succeeds.
+
+## Doc drift 2026-12-02
+
+- Auth (`auth`, N/A) page gone (404): marked `retired`.
+- Quickstart is now reached in-content only; Programmatic control is no longer linked anywhere (`reachable: none`, dropped from recording).
+- Shared state: the new "Read and write the state" step prints React code (`@copilotkit/react-core/v2`) on the Vue page (likely finding; not probed).

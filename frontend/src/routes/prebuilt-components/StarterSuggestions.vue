@@ -1,20 +1,14 @@
 <!--
-  harness: the whole file. Prebuilt Components' "Starter suggestions" section
-  says to call useConfigureSuggestions inside a child of CopilotKitProvider but
-  prints no call, no config shape, and no component. Written from the installed
-  type (dist/v2/hooks/use-configure-suggestions.d.ts, @copilotkit/vue 1.87.0):
-  a StaticSuggestionsConfig with `suggestions` + `available`.
+  Prebuilt Components — "Starter suggestions": the page's useConfigureSuggestions
+  call, verbatim. ADDED: the component wrapper and import (the page says to
+  call it inside a child of CopilotKitProvider but prints only the call).
 -->
 <!-- #region starter-suggestions -->
 <script setup lang="ts">
-import { useConfigureSuggestions } from "@copilotkit/vue/v2";
+import { useConfigureSuggestions } from "@copilotkit/vue/v2"; // ADDED: import
 
 useConfigureSuggestions({
-  suggestions: [
-    { title: "What's the weather in Paris?", message: "What's the weather in Paris?" },
-    { title: "What can you do?", message: "Briefly, what can you help me with?" },
-  ],
-  available: "always",
+  suggestions: [{ title: "Summarize", message: "Summarize this page" }],
 });
 </script>
 

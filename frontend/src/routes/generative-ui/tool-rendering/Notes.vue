@@ -43,7 +43,7 @@ const sources: SourceRef[] = [
   { title: "src/App.vue — the page's code", file: "frontend/src/routes/generative-ui/tool-rendering/App.vue", region: "app" },
   { title: "src/components/AgentExperience.vue — the page's zero-config version (not mounted)", file: "frontend/src/routes/generative-ui/tool-rendering/components/AgentExperience.zero-config.vue", region: "agent-experience-zero-config" },
   { title: "Deep Agent — TypeScript reading of the page's Python", file: "backend/src/toolRendering.ts", region: "tool-rendering-agent" },
-  { title: "tool_rendering_agent.py — as printed (not run)", file: "frontend/src/routes/generative-ui/tool-rendering/printed/tool_rendering_agent.py" },
+  { title: "agent.py — as printed (not run)", file: "frontend/src/routes/generative-ui/tool-rendering/printed/agent.py" },
 ];
 </script>
 
