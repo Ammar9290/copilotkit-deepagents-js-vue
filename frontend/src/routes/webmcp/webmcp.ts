@@ -1,4 +1,4 @@
-// WebMCP — "WebMCP only, with no agent", webmcp.ts, verbatim (2026-12-02).
+// WebMCP — "WebMCP only, with no agent", webmcp.ts, verbatim (re-checked against live doc 2026-12-07).
 //#region webmcp-core
 import { CopilotKitCore } from "@copilotkit/core";
 import { z } from "zod";

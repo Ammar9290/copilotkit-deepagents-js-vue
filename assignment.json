@@ -398,7 +398,7 @@
    "status": "N/A",
    "findings": [],
    "notes": [
-    "Not tested: the team doc has no Deep Agents (JS) result. Route /webmcp added 2026-12-02 (doc code verbatim, searchOrders stand-in ADDED); not probed, not filmed."
+    "Not tested (2026-12-07): needs a WebMCP-capable browser (document.modelContext), which CI lacks. Route /webmcp updated to the live doc code (OrderSearch.vue, webmcp.ts, App.vue :defaultWebMCPTools; DeleteOrder.tsx is React code on the Vue page, not mounted); not probed, not filmed."
    ],
    "links": []
   },

@@ -1,4 +1,4 @@
-<!-- WebMCP — "Vue frontend tool", OrderSearch.vue, verbatim (2026-12-02). -->
+<!-- WebMCP — "Vue frontend tool", OrderSearch.vue, verbatim (re-checked against live doc 2026-12-07). -->
 <!-- #region order-search -->
 <script setup lang="ts">
 import { z } from "zod";
