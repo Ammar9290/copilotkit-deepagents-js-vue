@@ -2,6 +2,19 @@
 
 What each `drift.mjs --sync` took into the snapshot (newest first).
 
+## 2026-12-07
+
+- quickstart: LOW prose (+1 / -1)
+- generative-ui/tool-rendering: MEDIUM structure, banner (+1 / -1)
+- shared-state: LOW prose (+1 / -1)
+- generative-ui/state-rendering: MEDIUM structure, banner (+1 / -1)
+- shared-state/streaming: MEDIUM structure, banner (+2 / -2)
+- shared-state/agent-readonly: LOW prose (+1 / -1)
+- auth: live HTTP 404, snapshot left as is
+- webmcp: HIGH code, structure (+111 / -28)
+- multi-agent/subagents: MEDIUM structure, banner (+1 / -1)
+- sidebar: added none; removed /vue/deepagents/inspector, /vue/deepagents/vs-code-extension
+
 ## 2026-12-02
 
 - prebuilt-components: NEW new (+67 / -0)

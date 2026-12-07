@@ -1,6 +1,6 @@
 {
  "root": "vue/deepagents",
- "savedAt": "2026-12-02",
+ "savedAt": "2026-12-07",
  "pages": [
   {
    "url": "/vue/deepagents",
@@ -43,16 +43,6 @@
    "group": "Other > Troubleshooting"
   },
   {
-   "url": "/vue/deepagents/prebuilt-components/copilot-threads-drawer",
-   "name": "Threads Drawer",
-   "group": "Basics > Threads"
-  },
-  {
-   "url": "/vue/deepagents/headless-threads",
-   "name": "Headless Threads",
-   "group": "Basics > Threads"
-  },
-  {
    "url": "/vue/deepagents/prebuilt-components",
    "name": "Prebuilt Components",
    "group": "Basics > Chat"
@@ -68,6 +58,16 @@
    "group": "Basics > Custom Look and Feel"
   },
   {
+   "url": "/vue/deepagents/prebuilt-components/copilot-threads-drawer",
+   "name": "Threads Drawer",
+   "group": "Basics > Threads"
+  },
+  {
+   "url": "/vue/deepagents/headless-threads",
+   "name": "Headless Threads",
+   "group": "Basics > Threads"
+  },
+  {
    "url": "/vue/deepagents/generative-ui/tool-based",
    "name": "Components as Tools",
    "group": "Generative UI > Controlled"
@@ -81,11 +81,6 @@
    "url": "/vue/deepagents/generative-ui/state-rendering",
    "name": "State Rendering",
    "group": "Generative UI > Controlled"
-  },
-  {
-   "url": "/vue/deepagents/generative-ui/mcp-apps",
-   "name": "MCP Apps",
-   "group": "Generative UI > Open-ended"
   },
   {
    "url": "/vue/deepagents/shared-state",
@@ -108,6 +103,11 @@
    "group": "Interactivity > Shared state"
   },
   {
+   "url": "/vue/deepagents/generative-ui/mcp-apps",
+   "name": "MCP Apps",
+   "group": "Generative UI > Open-ended"
+  },
+  {
    "url": "/vue/deepagents/human-in-the-loop",
    "name": "HITL Overview",
    "group": "Interactivity > Human-in-the-loop"
@@ -126,16 +126,6 @@
    "url": "/vue/deepagents/human-in-the-loop/governed-actions",
    "name": "Governed Action Approval UI",
    "group": "Interactivity > Human-in-the-loop"
-  },
-  {
-   "url": "/vue/deepagents/inspector",
-   "name": "Inspector",
-   "group": "Backend > Debugging"
-  },
-  {
-   "url": "/vue/deepagents/vs-code-extension",
-   "name": "VS Code Extension",
-   "group": "Backend > Debugging"
   },
   {
    "url": "/vue/deepagents/backend/copilot-runtime",
