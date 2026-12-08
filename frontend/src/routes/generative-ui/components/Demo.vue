@@ -1,23 +1,10 @@
 <script setup lang="ts">
-import { getCurrentInstance } from "vue";
-import { GenerativeUIChart } from "@copilotkit/vue/v2/generative-ui/chart";
-import { GenerativeUIMap } from "@copilotkit/vue/v2/generative-ui/map";
-
-import DemoFrame from "@/components/DemoFrame.vue";
-
-import App from "./App.vue";
-
-// harness: the page installs these in its own src/main.ts (see ./main.ts). The
-// harness entry is shared, so install them on the running app here.
-const app = getCurrentInstance()!.appContext.app;
-app.use(GenerativeUIChart).use(GenerativeUIMap);
+// ADDED (harness, 2026-12-08): Components and surfaces (React docs page, Vue tab) runs as its own small
+// Vite app, genui-components/ (Vite :5211, the doc's server.ts :8613), so the page's own src/main.ts and
+// plugins run as written without touching the shared entry. This route only sends the browser there.
+if (typeof window !== "undefined") window.location.replace("http://localhost:5211/");
 </script>
 
 <template>
-  <DemoFrame
-    parent-path="/generative-ui/components"
-    subtitle="agent: default (BuiltInAgent, TanStack factory, gpt-6-luna) · standardUI · /api/pages/generative-ui-components"
-  >
-    <App />
-  </DemoFrame>
+  <p style="padding: 1rem">This demo runs in <code>frontend/genui-components/</code> (:5211).</p>
 </template>

@@ -30,6 +30,8 @@ export const ACTION_MAP: Record<string, PageActionHandler> = {
   "shared-state-agent-readonly": vueTake({"silentOk":true}),
   "human-in-the-loop-governed-actions": vueTake({"clickAfter":"Approve and run","silentOk":true}),
   "generative-ui-state-rendering": vueTake({"silentOk":true}),
+  // ADDED (2026-12-08): the result is a rendered table component (expectUi in pages.config.ts), maybe with no text.
+  "generative-ui-components": vueTake({"silentOk":true}),
 };
 
 export async function executePageAction(

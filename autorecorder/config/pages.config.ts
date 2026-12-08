@@ -4,6 +4,7 @@
  *
  * Not registered (built routes stay in the app):
  *  - ❌ pages (HITL Overview, Pausing the Agent for Input, Headless Interrupts, Sub-agents): no clip.
+ *    Components and surfaces (❌, FINDINGS.md #5) is registered so it can be probed; core/working.ts films only ✅ pages.
  *  - Backend sidebar section (Runtime pages, Inspector) and Authentication: out of scope (QA-RULES §9).
  *  - Intelligence pages (Threads / AG-UI Streams, Thread & History Lifecycle): QA-RULES §9.
  *  - Built-in Agent guides and the Generative UI declarative / A2UI / Open Generative UI routes:
@@ -214,6 +215,28 @@ export const PAGES = definePages([
     "endLine": 24,
     "extraTabs": [{ "filePath": "frontend/src/routes/webmcp/webmcp.ts", "startLine": 3, "endLine": 26 }],
     "prompt": "Search my open orders"
+  },
+  // ADDED (2026-12-08, owner's request): Components and surfaces, the React docs page's Vue tab, built in its
+  // own small Vite app (frontend/genui-components/, :5211; the doc's server.ts :8613). The demo route redirects
+  // there. docStorage opens the doc on the Vue tab (the docs site keeps the framework tab in localStorage).
+  {
+    "id": "generative-ui-components",
+    "name": "Components and surfaces",
+    "videoName": "GenerativeUiComponents",
+    "docPath": "https://docs.copilotkit.ai/deepagents/generative-ui/components",
+    "route": "generative-ui/components",
+    "docStorage": { "frontend_framework": "vue" },
+    "ideFile": "frontend/genui-components/src/App.vue",
+    "startLine": 1,
+    "endLine": 16,
+    "extraTabs": [
+      { "filePath": "frontend/genui-components/src/main.ts", "startLine": 1, "endLine": 7 },
+      { "filePath": "frontend/genui-components/server.ts", "startLine": 1, "endLine": 38 }
+    ],
+    "prompt": "Compare the Starter, Team, and Enterprise plans in a table",
+    "waitAfterPromptMs": 6000,
+    "timeouts": { "replyStartMs": 90000 },
+    "expectUi": [{ "name": "table", "selector": "table" }]
   },
 ]);
 

@@ -197,11 +197,13 @@ export const NAV: NavGroup[] = [
         section: "Declarative",
         hasDemo: true,
         title: "Components and surfaces",
-        docPath: "/vue/deepagents/generative-ui/components",
-        summary: "The agent renders your own components in the chat and in areas of the page.",
+        // CHANGED (2026-12-08, owner's request): built from the Vue tab of the React docs page (React sidebar),
+        // as its own small Vite app (genui-components/, :5211; runtime server.ts :8613).
+        docPath: "/deepagents/generative-ui/components",
+        summary: "The agent renders standard components (tables, charts, maps) in the chat, on the doc's own BuiltInAgent + TanStack AI runtime.",
         status: "broken",
         statusNote:
-          "The page's TanStack BuiltInAgent runtime, run verbatim, fails every run with RUN_ERROR \"chat() needs a threadId\" (@tanstack/ai 1.4.0). Adding threadId: input.threadId fixes it in a scratch copy.",
+          "The Vue tab's server.ts calls TanStack chat() without a threadId; every run fails with \"chat() needs a threadId\" (FINDINGS.md #5).",
       },
       {
         path: "/generative-ui/components/surfaces",

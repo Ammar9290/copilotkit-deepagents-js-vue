@@ -2,7 +2,7 @@
 
 Open doc defects for https://docs.copilotkit.ai/vue/deepagents (Vue selected, agent built with LangChain Deep Agents in TypeScript), found by following each page verbatim in this harness. Statuses come from the team QA doc. Numbers are stable IDs (code cites `FINDINGS.md #N`); gaps are removed findings.
 
-Stack: `@copilotkit/vue` 1.90.2, `@copilotkit/runtime` 1.90.2, `@copilotkit/sdk-js` 1.90.2, `deepagents` 1.17.1, `@langchain/langgraph` 1.7.5, `@langchain/langgraph-cli` 1.8.1, `vue` 3.5.46, Vite 7 · every agent on `gpt-6-luna` · Node 24.19.0, npm 11.17.0 · Microsoft Windows 11 Pro · docs https://docs.copilotkit.ai/vue/deepagents, snapshot 2026-11-12 in `doc-snapshot/`. CI installs npm `latest` CopilotKit each run.
+Stack: `@copilotkit/vue` 1.91.0, `@copilotkit/runtime` 1.91.0, `@copilotkit/sdk-js` 1.91.0, `deepagents` 1.17.1, `@langchain/langgraph` 1.7.7, `@langchain/langgraph-cli` 1.9.0, `vue` 3.5.47, Vite 8 · every agent on `gpt-6-luna` · Node 24.19.0, npm 11.17.0 · Microsoft Windows 11 Pro · docs https://docs.copilotkit.ai/vue/deepagents, snapshot 2026-11-12 in `doc-snapshot/`. CI installs npm `latest` CopilotKit each run.
 
 ## Dev blockers (seen with `vite` and normal use of the page)
 
@@ -17,6 +17,9 @@ Stack: `@copilotkit/vue` 1.90.2, `@copilotkit/runtime` 1.90.2, `@copilotkit/sdk-
 
 ### [Sub-agents](https://docs.copilotkit.ai/vue/deepagents/multi-agent/subagents)
 - **#4** The page says the feature is "Not available for Langchain DeepAgents yet" and prints no code; its text still points at an excerpt and "tool code below" that do not exist. (Team QA doc: ❌.)
+
+### [Components and surfaces](https://docs.copilotkit.ai/deepagents/generative-ui/components)
+- **#5** The Vue tab's `server.ts` calls TanStack's `chat({ adapter: openaiText("gpt-6-luna"), messages, systemPrompts: [...], tools, abortController })` with no `threadId`. **Error:** every run ends with `Agent execution failed: Error: chat() needs a threadId. Pass a non-empty string, for example the id of the conversation.` (`@tanstack/ai` 1.11.0). **Result:** the chat shows only the user message; no table renders (local probe 2/2, 2026-12-08). Same defect as the React tab (deepagents-js/react FINDINGS.md #8).
 
 ## Minor notes
 - Quickstart: the page registers a `BuiltInAgent` and never wires a Deep Agent; the Deep Agent connection (`LangGraphAgent` → LangGraph JS dev server, `frontend/server/lib/deep-agent.ts`) comes from the React Deep Agents Quickstart.

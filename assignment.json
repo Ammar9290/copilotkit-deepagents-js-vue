@@ -4,13 +4,13 @@
  "repo": "copilotkit-deepagents-js-vue",
  "docBase": "https://docs.copilotkit.ai/vue/deepagents/",
  "versions": {
-  "@copilotkit/vue": "1.90.2",
-  "@copilotkit/runtime": "1.90.2",
-  "@copilotkit/sdk-js": "1.90.2",
+  "@copilotkit/vue": "1.91.0",
+  "@copilotkit/runtime": "1.91.0",
+  "@copilotkit/sdk-js": "1.91.0",
   "deepagents": "1.17.1",
-  "@langchain/langgraph": "1.7.5",
-  "@langchain/langgraph-cli": "1.8.1",
-  "vue": "3.5.46"
+  "@langchain/langgraph": "1.7.7",
+  "@langchain/langgraph-cli": "1.9.0",
+  "vue": "3.5.47"
  },
  "testedContext": {
   "os": "Microsoft Windows 11 Pro",
@@ -523,6 +523,23 @@
    ],
    "links": [],
    "retired": "doc page removed 2026-12-02"
+  },
+  {
+   "id": "generative-ui-components",
+   "label": "Components and surfaces",
+   "kind": "guide",
+   "group": "Generative UI",
+   "docPath": "https://docs.copilotkit.ai/deepagents/generative-ui/components",
+   "reachable": "sidebar",
+   "status": "❌",
+   "findings": [
+    5
+   ],
+   "notes": [
+    "2026-12-08: owner's request: the React docs page https://docs.copilotkit.ai/deepagents/generative-ui/components (React sidebar) carries Vue tab code; built from that tab.",
+    "Issue: the Vue tab's server.ts calls chat() without a threadId; every run fails with \"chat() needs a threadId\" and no table renders (local probe 2/2 fail, 2026-12-08). FINDINGS.md #5."
+   ],
+   "links": []
   }
  ]
 }
