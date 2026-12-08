@@ -32,6 +32,15 @@ export const ACTION_MAP: Record<string, PageActionHandler> = {
   "generative-ui-state-rendering": vueTake({"silentOk":true}),
   // ADDED (2026-12-08): the result is a rendered table component (expectUi in pages.config.ts), maybe with no text.
   "generative-ui-components": vueTake({"silentOk":true}),
+  // ADDED (2026-12-08): Components and surfaces sub-pages; the result is rendered components, maybe with no text.
+  "genui-surfaces": vueTake({"silentOk":true}),
+  "genui-catalogs": vueTake({"silentOk":true}),
+  "genui-standard-catalog": vueTake({"silentOk":true}),
+  "genui-state-and-actions": vueTake({"clickAfter":"Add to cart","silentOk":true}),
+  "genui-theming": vueTake({"silentOk":true}),
+  "genui-transports": vueTake({"silentOk":true}),
+  "genui-markdown-mode": vueTake({"silentOk":true}),
+  "genui-from-a2ui": vueTake({"silentOk":true}),
 };
 
 export async function executePageAction(

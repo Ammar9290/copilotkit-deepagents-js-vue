@@ -1,4 +1,4 @@
-<!-- harness: FeaturedProducts.vue renders <ProductRow :products>, which no page shows. -->
+<!-- ADDED: FeaturedProducts.vue renders <ProductRow :products>, which no page shows. -->
 <script setup lang="ts">
 import type { Product } from "../product";
 

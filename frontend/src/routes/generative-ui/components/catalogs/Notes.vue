@@ -52,6 +52,7 @@ const sources: SourceRef[] = [
   { title: "Type your components — verbatim (not executed)", file: "frontend/src/routes/generative-ui/components/catalogs/src/snippets/type-your-components.ts" },
   { title: "Combine + export — verbatim (not executed)", file: "frontend/src/routes/generative-ui/components/catalogs/src/snippets/combine-and-export.ts" },
   { title: "Valibot props line, wrapped by the harness", file: "frontend/src/routes/generative-ui/components/catalogs/src/snippets/valibot-catalog.ts" },
+  { title: "functions: fragment (2026-12-08 page), wrapped by the harness", file: "frontend/src/routes/generative-ui/components/catalogs/src/snippets/functions-fragment.ts", region: "functions" },
   { title: "Runtime — genui_agent as default", file: "frontend/server/runtimes/generative-ui-components-catalogs.ts", region: "runtime" },
   { title: "genui_agent — the Deep Agent (repo-authored)", file: "backend/src/genui.ts", region: "genui-agent" },
 ];

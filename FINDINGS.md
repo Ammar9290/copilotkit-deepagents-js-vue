@@ -21,12 +21,18 @@ Stack: `@copilotkit/vue` 1.91.0, `@copilotkit/runtime` 1.91.0, `@copilotkit/sdk-
 ### [Components and surfaces](https://docs.copilotkit.ai/deepagents/generative-ui/components)
 - **#5** The Vue tab's `server.ts` calls TanStack's `chat({ adapter: openaiText("gpt-6-luna"), messages, systemPrompts: [...], tools, abortController })` with no `threadId`. **Error:** every run ends with `Agent execution failed: Error: chat() needs a threadId. Pass a non-empty string, for example the id of the conversation.` (`@tanstack/ai` 1.11.0). **Result:** the chat shows only the user message; no table renders (local probe 2/2, 2026-12-08). Same defect as the React tab (deepagents-js/react FINDINGS.md #8).
 
+### [Adopt from A2UI](https://docs.copilotkit.ai/deepagents/generative-ui/components/from-a2ui)
+- **#6** The Vue "After" catalog cannot be built from the page: it registers `component: Airport` and `component: Arrow` and uses `z`, none of which is imported or defined anywhere on the page (the Vue tab also says `@copilotkit/vue` has no custom v0.9 catalog, so there are no renderers to carry over). **Doc:** Vue tab, "After" catalog: `createGenerativeUI({ id: "acme/flights@1", extends: [standardUI], components: { Airport: { component: Airport, ..., props: z.object({ code: z.string(), city: z.string() }) }, Arrow: { component: Arrow, ... } } })`. **Error:** the demo fails to load: `ReferenceError: Airport is not defined` (app-ui.after.ts:10). **Confirmed by harness:** with `z` imported and harness-written `Airport.vue` / `Arrow.vue` (`src/app-ui.ts`, not mounted) the agent renders Airport, Arrow, Airport. Local probe 2/2 fail, 2026-12-08. Same defect as the React tab (deepagents-js/react, from-a2ui route).
+
 ## Minor notes
 - Quickstart: the page registers a `BuiltInAgent` and never wires a Deep Agent; the Deep Agent connection (`LangGraphAgent` → LangGraph JS dev server, `frontend/server/lib/deep-agent.ts`) comes from the React Deep Agents Quickstart.
 - Programmatic Control: the page's App renders only Run/Stop, so the run is visible only through the harness's log panel (status from the source harness, not the team doc).
 - Threads pages need a CopilotKit Intelligence key (`CPK_INTELLIGENCE_API_KEY`, `frontend/.env`); the drawer's `public-license-key="ck_pub_..."` is the doc's literal placeholder.
 - Model: the Deep Agent graphs default to `gpt-6-luna` (`OPENAI_MODEL`, `backend/src/shared.ts`; CHANGED: user's instruction, doc: `gpt-4o` from the React Quickstart).
 - HARNESS: ports remapped (Vite 5210, doc 5173 via `--port`; runtime 8611, doc 8200 via `RUNTIME_PORT`, and the Quickstart's absolute `runtime-url`; LangGraph 8612, doc 8123 via `--port` / `LANGGRAPH_DEPLOYMENT_URL`).
+- Surfaces (Vue tab): `FeaturedProducts.vue` imports `type { Product } from "../product"` and `ProductRow from "./ProductRow.vue"`, neither shown on the page (the reader's own product type and row; ADDED in `surfaces/src/`).
+- Standard catalog: the component table links to `/claude-sdk-python/generative-ui/components/standard-catalog/<name>` on the Deep Agents page.
+- Components sub-pages (React docs pages, Vue tab, 2026-12-08): no runtime is printed; each route runs on its own path of this repo's runtime (8611) with the Deep Agent `genui_agent` (`markdown_mode_agent` for Markdown mode), as the React harness points its sub-pages at its own `/api/copilotkit`.
 
 ## Build-only (`vue-tsc` / `vite build`)
 - `vue-tsc --noEmit -p tsconfig.app.json` reports 58 type errors in verbatim doc code; `vite build` succeeds.

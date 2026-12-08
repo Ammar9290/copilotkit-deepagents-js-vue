@@ -210,11 +210,12 @@ export const NAV: NavGroup[] = [
         section: "Declarative",
         hasDemo: true,
         title: "Surfaces",
-        docPath: "/vue/deepagents/generative-ui/components/surfaces",
+        // CHANGED (2026-12-08, owner's request): built from the Vue tab of the React docs page (React sidebar).
+        docPath: "/deepagents/generative-ui/components/surfaces",
         summary: "Named areas of the page the agent can render into.",
-        status: "partial",
+        status: "working",
         statusNote:
-          "FeaturedProducts swaps its fallback row for the agent's grid and restores it after deleteSurface. It runs only with product.ts and ProductRow.vue, which the harness wrote because no page prints them.",
+          "The agent renders a ProductGrid into the featured target, replacing the fallback row. product.ts and ProductRow.vue are ADDED (the page imports them but never shows them).",
         noTsBackend: true,
       },
       {
@@ -222,11 +223,12 @@ export const NAV: NavGroup[] = [
         section: "Declarative",
         hasDemo: true,
         title: "Catalogs",
-        docPath: "/vue/deepagents/generative-ui/components/catalogs",
+        // CHANGED (2026-12-08, owner's request): built from the Vue tab of the React docs page (React sidebar).
+        docPath: "/deepagents/generative-ui/components/catalogs",
         summary: "Declaring which components the agent may use, and their props schema.",
         status: "working",
         statusNote:
-          "The verbatim ProductGrid, ProductCard and shop-ui render a product grid in the chat. exportA2UICatalog fails to type-check on a Vue catalog (TS2345) but runs.",
+          "The verbatim ProductGrid, ProductCard and shop-ui render a product grid in the chat.",
         noTsBackend: true,
       },
       {
@@ -234,11 +236,12 @@ export const NAV: NavGroup[] = [
         section: "Declarative",
         hasDemo: true,
         title: "Standard Catalog",
-        docPath: "/vue/deepagents/generative-ui/components/standard-catalog",
+        // CHANGED (2026-12-08, owner's request): built from the Vue tab of the React docs page (React sidebar).
+        docPath: "/deepagents/generative-ui/components/standard-catalog",
         summary: "The built-in component set, and overriding or omitting entries.",
-        status: "partial",
+        status: "working",
         statusNote:
-          "standardUI and the MyCard override render, but the page's Vue setup installs no chart plugin, so the 'Chart works out of the box' claim shows a data table.",
+          "standardUI renders a Table in the chat; the MyCard override tab uses the page's overrides catalog.",
         noTsBackend: true,
       },
       {
@@ -246,11 +249,12 @@ export const NAV: NavGroup[] = [
         section: "Declarative",
         hasDemo: true,
         title: "State and actions",
-        docPath: "/vue/deepagents/generative-ui/components/state-and-actions",
+        // CHANGED (2026-12-08, owner's request): built from the Vue tab of the React docs page (React sidebar).
+        docPath: "/deepagents/generative-ui/components/state-and-actions",
         summary: "Generated components reading app state and firing actions back.",
-        status: "partial",
+        status: "working",
         statusNote:
-          "Add to cart runs useGenerativeUIFunction and updates app state. The printed ProductCard.vue never reads the bound inCart prop, and shop-ui.ts is printed twice with different contents.",
+          "A ProductCard renders and Add to cart runs useGenerativeUIFunction, updating the cart store.",
         noTsBackend: true,
       },
       {
@@ -258,11 +262,12 @@ export const NAV: NavGroup[] = [
         section: "Declarative",
         hasDemo: true,
         title: "Theming",
-        docPath: "/vue/deepagents/generative-ui/components/theming",
+        // CHANGED (2026-12-08, owner's request): built from the Vue tab of the React docs page (React sidebar).
+        docPath: "/deepagents/generative-ui/components/theming",
         summary: "Styling generated surfaces with theme tokens.",
         status: "working",
         statusNote:
-          "The theme turns the Button amber and holds in dark mode via the `dark` class. The typo key is a type error, as the page says it should be.",
+          "The theme turns the Button amber and holds in dark mode via the `dark` class.",
         noTsBackend: true,
       },
       {
@@ -270,11 +275,12 @@ export const NAV: NavGroup[] = [
         section: "Declarative",
         hasDemo: true,
         title: "Transports",
-        docPath: "/vue/deepagents/generative-ui/components/transports",
+        // CHANGED (2026-12-08, owner's request): built from the Vue tab of the React docs page (React sidebar).
+        docPath: "/deepagents/generative-ui/components/transports",
         summary: "How generated UI reaches the client.",
         status: "working",
         statusNote:
-          "The tool transport, the markdown transport and agentIds scoping each behave as described. The runtime snippet is a Next.js route file with `agent` undefined.",
+          "The tool transport renders a Table; markdown transport and agentIds scoping are on the other tabs.",
         noTsBackend: true,
       },
       {
@@ -282,11 +288,12 @@ export const NAV: NavGroup[] = [
         section: "Declarative",
         hasDemo: true,
         title: "Markdown Mode",
-        docPath: "/vue/deepagents/generative-ui/components/markdown-mode",
+        // CHANGED (2026-12-08, owner's request): built from the Vue tab of the React docs page (React sidebar).
+        docPath: "/deepagents/generative-ui/components/markdown-mode",
         summary: "Components embedded inside streamed markdown.",
         status: "working",
         statusNote:
-          "The verbatim App.vue with the markdown transport renders a slider-and-price block inside the reply from a tool-less Deep Agent.",
+          "The verbatim App.vue with the markdown transport renders a slider-and-price block inside the reply.",
         noTsBackend: true,
       },
       {
@@ -294,11 +301,12 @@ export const NAV: NavGroup[] = [
         section: "Declarative",
         hasDemo: true,
         title: "Adopt from A2UI",
-        docPath: "/vue/deepagents/generative-ui/components/from-a2ui",
+        // CHANGED (2026-12-08, owner's request): built from the Vue tab of the React docs page (React sidebar).
+        docPath: "/deepagents/generative-ui/components/from-a2ui",
         summary: "Migrating an A2UI catalog to components and surfaces.",
-        status: "partial",
+        status: "broken",
         statusNote:
-          "The After catalog renders Airport/Arrow/Airport only after adding the z, Airport and Arrow imports the snippet omits. The React a2ui-renderer sections and the Vue Before path are not runnable.",
+          "The Vue \"After\" catalog uses Airport, Arrow and z, never imported or defined on the page: ReferenceError: Airport is not defined (FINDINGS.md #6).",
         noTsBackend: true,
       },
       {

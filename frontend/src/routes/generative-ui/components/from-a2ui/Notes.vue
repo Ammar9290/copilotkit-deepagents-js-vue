@@ -10,7 +10,7 @@ const findings: Finding[] = [
     body: "`z`, `Airport` and `Arrow` are never imported or defined (vue-tsc: TS2304 ×5). The page says \"your renderers stay as they are\", but a Vue reader has no renderers to keep: the Vue tab of \"Convert a custom catalog\" says `@copilotkit/vue` has no way to build a custom v0.9 catalog. `src/app-ui.ts` adds the three imports (marked harness); `Airport.vue` and `Arrow.vue` are harness-written.",
   },
   {
-    title: "Works after the imports (Deep Agent, 2026-11-13)",
+    title: "Works only after the imports (harness evidence, not mounted)",
     body: [
       "\"Show my flight from SFO to JFK with the Airport and Arrow components in a row\" → `render_ui` builds a standard `Row` (from `extends: [standardUI]`) holding Airport, Arrow, Airport — custom and standard components in one surface, `catalogId: acme/flights@1`.",
       "`Arrow` with no `props` schema is accepted by the types and at runtime.",
@@ -33,8 +33,8 @@ const findings: Finding[] = [
 
 const sources: SourceRef[] = [
   { title: "src/After.vue — \"After\" provider line (closed by the harness)", file: `${B}/After.vue` },
-  { title: "src/app-ui.after.ts — the \"After\" catalog, verbatim (not executed)", file: `${B}/app-ui.after.ts` },
-  { title: "src/app-ui.ts — the same + 3 harness imports (runs)", file: `${B}/app-ui.ts` },
+  { title: "src/app-ui.after.ts — the \"After\" catalog, verbatim (mounted by the demo)", file: `${B}/app-ui.after.ts` },
+  { title: "src/app-ui.ts — the same + 3 harness imports (evidence, not mounted)", file: `${B}/app-ui.ts` },
   { title: "src/components/Airport.vue — harness", file: `${B}/components/Airport.vue` },
   { title: "src/components/Arrow.vue — harness", file: `${B}/components/Arrow.vue` },
   { title: "src/Before.vue — \"Before\" provider line (not mounted)", file: `${B}/Before.vue` },
@@ -43,11 +43,11 @@ const sources: SourceRef[] = [
 
 const what = [
   "Migrating from the `a2ui` provider option (A2UI v0.9 catalog + runtime a2ui middleware) to components and surfaces: the provider takes `:generativeUI=\"{ ui }\"`, the catalog becomes one `createGenerativeUI` entry per component with plain prop types, and the runtime needs no A2UI option.",
-  "The demo runs the \"After\" side: a flights catalog extending `standardUI` with two custom components, against the Deep Agent `genui_agent`.",
+  "The demo runs the \"After\" side as printed (2026-12-08, the React docs page's Vue tab): it fails to load with `ReferenceError: Airport is not defined` (FINDINGS.md #6).",
 ];
 const tryIt = {
   prompts: ["Show my flight from SFO (San Francisco) to JFK (New York) with the Airport and Arrow components in a row"],
-  expect: "A Row with an SFO airport card, an arrow, and a JFK airport card in the chat.",
+  expect: "As printed: the demo fails to load (ReferenceError: Airport is not defined). With src/app-ui.ts: a Row with an SFO airport card, an arrow and a JFK airport card.",
   fail: "“Part of this UI couldn't be shown”: check that the runtime is up (`/health`) and ask again.",
 };
 </script>

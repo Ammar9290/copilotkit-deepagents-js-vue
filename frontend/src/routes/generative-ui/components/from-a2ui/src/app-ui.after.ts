@@ -1,6 +1,6 @@
 // Adopt from A2UI — "Convert a custom catalog", Vue tab, "After", verbatim.
-// Not executed: `z`, `Airport` and `Arrow` are never imported or defined.
-// The running catalog is ./app-ui.ts.
+// Mounted by the demo as printed (2026-12-08): `z`, `Airport` and `Arrow` are never imported or defined.
+// ./app-ui.ts adds the imports (harness evidence, not mounted).
 import {
   createGenerativeUI,
   standardUI,

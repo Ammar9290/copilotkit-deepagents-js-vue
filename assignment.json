@@ -540,6 +540,179 @@
     "Issue: the Vue tab's server.ts calls chat() without a threadId; every run fails with \"chat() needs a threadId\" and no table renders (local probe 2/2 fail, 2026-12-08). FINDINGS.md #5."
    ],
    "links": []
+  },
+  {
+   "id": "genui-surfaces",
+   "label": "Surfaces",
+   "kind": "guide",
+   "group": "Generative UI",
+   "child": true,
+   "docPath": "https://docs.copilotkit.ai/deepagents/generative-ui/components/surfaces",
+   "reachable": "sidebar",
+   "status": "✅",
+   "findings": [],
+   "notes": [
+    "2026-12-08: owner's request: the React docs page https://docs.copilotkit.ai/deepagents/generative-ui/components/surfaces (React sidebar) carries Vue tab code; built from that tab.",
+    "The agent renders a ProductGrid of three shoes into the featured target, replacing the row (local probe 2/2, 2026-12-08). Product type and ProductRow.vue are the reader's own (minor note)."
+   ],
+   "links": [
+    {
+     "clip": "DPJ-vue-20-Surfaces",
+     "loom": null
+    }
+   ],
+   "probed": true
+  },
+  {
+   "id": "genui-catalogs",
+   "label": "Catalogs",
+   "kind": "guide",
+   "group": "Generative UI",
+   "child": true,
+   "docPath": "https://docs.copilotkit.ai/deepagents/generative-ui/components/catalogs",
+   "reachable": "sidebar",
+   "status": "✅",
+   "findings": [],
+   "notes": [
+    "2026-12-08: owner's request: the React docs page https://docs.copilotkit.ai/deepagents/generative-ui/components/catalogs (React sidebar) carries Vue tab code; built from that tab.",
+    "A grid of ProductCards renders in the chat (local probe 2/2, 2026-12-08)."
+   ],
+   "links": [
+    {
+     "clip": "DPJ-vue-21-Catalogs",
+     "loom": null
+    }
+   ],
+   "probed": true
+  },
+  {
+   "id": "genui-standard-catalog",
+   "label": "Standard catalog",
+   "kind": "guide",
+   "group": "Generative UI",
+   "child": true,
+   "docPath": "https://docs.copilotkit.ai/deepagents/generative-ui/components/standard-catalog",
+   "reachable": "sidebar",
+   "status": "✅",
+   "findings": [],
+   "notes": [
+    "2026-12-08: owner's request: the React docs page https://docs.copilotkit.ai/deepagents/generative-ui/components/standard-catalog (React sidebar) carries Vue tab code; built from that tab.",
+    "A standard Table renders in the chat (local probe 2/2, 2026-12-08)."
+   ],
+   "links": [
+    {
+     "clip": "DPJ-vue-22-StandardCatalog",
+     "loom": null
+    }
+   ],
+   "probed": true
+  },
+  {
+   "id": "genui-state-and-actions",
+   "label": "State and actions",
+   "kind": "guide",
+   "group": "Generative UI",
+   "child": true,
+   "docPath": "https://docs.copilotkit.ai/deepagents/generative-ui/components/state-and-actions",
+   "reachable": "sidebar",
+   "status": "✅",
+   "findings": [],
+   "notes": [
+    "2026-12-08: owner's request: the React docs page https://docs.copilotkit.ai/deepagents/generative-ui/components/state-and-actions (React sidebar) carries Vue tab code; built from that tab.",
+    "A ProductCard renders; Add to cart updates the cart store (local probe 2/2, 2026-12-08)."
+   ],
+   "links": [
+    {
+     "clip": "DPJ-vue-23-StateAndActions",
+     "loom": null
+    }
+   ],
+   "probed": true
+  },
+  {
+   "id": "genui-theming",
+   "label": "Theming",
+   "kind": "guide",
+   "group": "Generative UI",
+   "child": true,
+   "docPath": "https://docs.copilotkit.ai/deepagents/generative-ui/components/theming",
+   "reachable": "sidebar",
+   "status": "✅",
+   "findings": [],
+   "notes": [
+    "2026-12-08: owner's request: the React docs page https://docs.copilotkit.ai/deepagents/generative-ui/components/theming (React sidebar) carries Vue tab code; built from that tab.",
+    "A Card with an amber primary Button (the theme accent) renders (local probe 2/2, 2026-12-08)."
+   ],
+   "links": [
+    {
+     "clip": "DPJ-vue-24-Theming",
+     "loom": null
+    }
+   ],
+   "probed": true
+  },
+  {
+   "id": "genui-transports",
+   "label": "Transports",
+   "kind": "guide",
+   "group": "Generative UI",
+   "child": true,
+   "docPath": "https://docs.copilotkit.ai/deepagents/generative-ui/components/transports",
+   "reachable": "sidebar",
+   "status": "✅",
+   "findings": [],
+   "notes": [
+    "2026-12-08: owner's request: the React docs page https://docs.copilotkit.ai/deepagents/generative-ui/components/transports (React sidebar) carries Vue tab code; built from that tab.",
+    "Tool transport: a standard Table renders (local probe 2/2, 2026-12-08)."
+   ],
+   "links": [
+    {
+     "clip": "DPJ-vue-25-Transports",
+     "loom": null
+    }
+   ],
+   "probed": true
+  },
+  {
+   "id": "genui-markdown-mode",
+   "label": "Markdown mode",
+   "kind": "guide",
+   "group": "Generative UI",
+   "child": true,
+   "docPath": "https://docs.copilotkit.ai/deepagents/generative-ui/components/markdown-mode",
+   "reachable": "sidebar",
+   "status": "✅",
+   "findings": [],
+   "notes": [
+    "2026-12-08: owner's request: the React docs page https://docs.copilotkit.ai/deepagents/generative-ui/components/markdown-mode (React sidebar) carries Vue tab code; built from that tab.",
+    "A seat slider with the monthly price renders inside the markdown reply (local probe 2/2, 2026-12-08)."
+   ],
+   "links": [
+    {
+     "clip": "DPJ-vue-26-MarkdownMode",
+     "loom": null
+    }
+   ],
+   "probed": true
+  },
+  {
+   "id": "genui-from-a2ui",
+   "label": "Adopt from A2UI",
+   "kind": "guide",
+   "group": "Generative UI",
+   "child": true,
+   "docPath": "https://docs.copilotkit.ai/deepagents/generative-ui/components/from-a2ui",
+   "reachable": "sidebar",
+   "status": "❌",
+   "findings": [
+    6
+   ],
+   "notes": [
+    "2026-12-08: owner's request: the React docs page https://docs.copilotkit.ai/deepagents/generative-ui/components/from-a2ui (React sidebar) carries Vue tab code; built from that tab.",
+    "Issue: the Vue \"After\" catalog uses Airport, Arrow and z, never imported or defined on the page; the demo fails to load with \"ReferenceError: Airport is not defined\" (local probe 2/2 fail, 2026-12-08). FINDINGS.md #6."
+   ],
+   "links": [],
+   "probed": true
   }
  ]
 }

@@ -105,6 +105,8 @@ export const PROJECT: ProjectConfig = {
 };
 /** Absolute doc URL for a page's `docPath`. */
 export function docUrlFor(docPath: string): string {
+  // ADDED (2026-12-08): React-sidebar pages (Components and surfaces and its sub-pages) give an absolute docPath.
+  if (/^https?:\/\//.test(docPath)) return docPath;
   return `${PROJECT.docBaseUrl.replace(/\/$/, '')}/${docPath.replace(/^\//, '')}`;
 }
 

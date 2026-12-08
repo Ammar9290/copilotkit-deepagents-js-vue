@@ -70,6 +70,14 @@
    "/vue/deepagents/backend/copilot-runtime",
    "/vue/deepagents/inspector"
   ],
-  "/deepagents/generative-ui/components": []
+  "/deepagents/generative-ui/components": [],
+  "/deepagents/generative-ui/components/surfaces": [],
+  "/deepagents/generative-ui/components/catalogs": [],
+  "/deepagents/generative-ui/components/standard-catalog": [],
+  "/deepagents/generative-ui/components/state-and-actions": [],
+  "/deepagents/generative-ui/components/theming": [],
+  "/deepagents/generative-ui/components/transports": [],
+  "/deepagents/generative-ui/components/markdown-mode": [],
+  "/deepagents/generative-ui/components/from-a2ui": []
  }
 }
