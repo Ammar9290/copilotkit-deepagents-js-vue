@@ -22,7 +22,7 @@ Move the slider to change the seat count.
 Each line is one [A2UI v1.0](https://a2ui.org) operation. The UI is plain text, so this works with any AG-UI agent that streams text.
 
 <Callout type="info" title="React Native">
-  Markdown mode is not available on React Native yet. `GenerativeUIProvider` from `@copilotkit/react-native/generative-ui` uses the [tool transport](/claude-sdk-python/generative-ui/components/transports#tool-transport) only: `transport: "markdown"` is a type error, and passed from JavaScript it is dropped, with a warning in development.
+  Markdown mode is not available on React Native yet. `GenerativeUIProvider` from `@copilotkit/react-native/generative-ui` uses the [tool transport](/deepagents/generative-ui/components/transports#tool-transport) only: `transport: "markdown"` is a type error, and passed from JavaScript it is dropped, with a warning in development.
 </Callout>
 
 ## Turn it on [#turn-it-on]
@@ -91,7 +91,7 @@ The UI paints while the reply is still streaming:
 
 - **In the reply.** A code block renders where it is in the text.
 - **In the same surface again.** A later block in the same reply with the same `surfaceId` updates that surface instead of adding a second one.
-- **On the page.** A block with a target, ```` ```a2ui target=featured ````, renders in `<GenerativeUISurface id="featured">`, or `<copilot-generative-ui-surface id="featured">` in Angular. A later reply can update it. See [Surfaces](/claude-sdk-python/generative-ui/components/surfaces).
+- **On the page.** A block with a target, ```` ```a2ui target=featured ````, renders in `<GenerativeUISurface id="featured">`, or `<copilot-generative-ui-surface id="featured">` in Angular. A later reply can update it. See [Surfaces](/deepagents/generative-ui/components/surfaces).
 
 If the agent leaves out `createSurface`, CopilotKit adds one.
 
@@ -181,7 +181,7 @@ The v1 chat components in `@copilotkit/react-ui` (`CopilotChat`, `CopilotSidebar
 ## Limits [#limits]
 
 - A block must start at the beginning of a line. A block that is indented inside a list item renders as code.
-- Values are literals, bindings (`{"@path": "/seats"}`) or function values (`{"@call": "calc", "args": { "expression": "seats * 29", "seats": {"@path": "/seats"} }}`); see [function values](/claude-sdk-python/generative-ui/components/state-and-actions#compute-values-in-the-browser). There are no operators outside `calc`, and no function that maps over a list.
+- Values are literals, bindings (`{"@path": "/seats"}`) or function values (`{"@call": "calc", "args": { "expression": "seats * 29", "seats": {"@path": "/seats"} }}`); see [function values](/deepagents/generative-ui/components/state-and-actions#compute-values-in-the-browser). There are no operators outside `calc`, and no function that maps over a list.
 - A `surfaceId` is never used twice, also after `deleteSurface`.
 
 To run it, start [`examples/v2/a2ui-markdown`](https://github.com/CopilotKit/CopilotKit/tree/main/examples/v2/a2ui-markdown) with the built-in agent or the LangChain Python agent, and open `/?transport=markdown`.

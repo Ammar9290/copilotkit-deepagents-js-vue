@@ -304,9 +304,9 @@ export const NAV: NavGroup[] = [
         // CHANGED (2026-12-08, owner's request): built from the Vue tab of the React docs page (React sidebar).
         docPath: "/deepagents/generative-ui/components/from-a2ui",
         summary: "Migrating an A2UI catalog to components and surfaces.",
-        status: "broken",
+        status: "working",
         statusNote:
-          "The Vue \"After\" catalog uses Airport, Arrow and z, never imported or defined on the page: ReferenceError: Airport is not defined (FINDINGS.md #6).",
+          "Owner decision 2026-12-08: a migration page, so Airport / Arrow are the reader's renderers and z a missing import (ADDED; minor note).",
         noTsBackend: true,
       },
       {

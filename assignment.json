@@ -685,7 +685,8 @@
    "findings": [],
    "notes": [
     "2026-12-08: owner's request: the React docs page https://docs.copilotkit.ai/deepagents/generative-ui/components/markdown-mode (React sidebar) carries Vue tab code; built from that tab.",
-    "A seat slider with the monthly price renders inside the markdown reply (local probe 2/2, 2026-12-08)."
+    "A seat slider with the monthly price renders inside the markdown reply (local probe 2/2, 2026-12-08).",
+    "2026-12-08 drift (HIGH code, banner +3/-3): only link prefixes changed (/claude-sdk-python/ → /deepagents/); the Vue tab code is unchanged. Snapshot synced; local probe 2/2 after the sync."
    ],
    "links": [
     {
@@ -703,15 +704,19 @@
    "child": true,
    "docPath": "https://docs.copilotkit.ai/deepagents/generative-ui/components/from-a2ui",
    "reachable": "sidebar",
-   "status": "❌",
-   "findings": [
-    6
-   ],
+   "status": "✅",
+   "findings": [],
    "notes": [
     "2026-12-08: owner's request: the React docs page https://docs.copilotkit.ai/deepagents/generative-ui/components/from-a2ui (React sidebar) carries Vue tab code; built from that tab.",
-    "Issue: the Vue \"After\" catalog uses Airport, Arrow and z, never imported or defined on the page; the demo fails to load with \"ReferenceError: Airport is not defined\" (local probe 2/2 fail, 2026-12-08). FINDINGS.md #6."
+    "2026-12-08: owner decision: migration page, the reader's own renderers; ✅ with minor note.",
+    "The After provider renders the agent's Airport → Arrow → Airport row with the stand-in renderers (local probe 2/2, 2026-12-08). FINDINGS.md minor note."
    ],
-   "links": [],
+   "links": [
+    {
+     "clip": "DPJ-vue-27-FromA2UI",
+     "loom": null
+    }
+   ],
    "probed": true
   }
  ]

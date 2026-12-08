@@ -1,4 +1,4 @@
-<!-- harness: the page never shows Airport (it says "your renderers stay as they are"). -->
+<!-- ADDED: the page never shows Airport (it says "your renderers stay as they are"). -->
 <script setup lang="ts">
 defineProps<{ code: string; city: string }>();
 </script>

@@ -57,3 +57,7 @@ What each `drift.mjs --sync` took into the snapshot (newest first).
 - inspector: NEW new (+360 / -0)
 - auth: live HTTP 404, snapshot left as is
 - sidebar: baseline saved (36 pages)
+
+## 2026-12-08 (https://docs.copilotkit.ai/deepagents/generative-ui/components/markdown-mode)
+
+- https://docs.copilotkit.ai/deepagents/generative-ui/components/markdown-mode: HIGH code, banner (+3 / -3)

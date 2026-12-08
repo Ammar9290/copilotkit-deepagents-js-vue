@@ -4,8 +4,8 @@
 -->
 <script setup lang="ts">
 import { CopilotChat, CopilotKitProvider } from "@copilotkit/vue/v2"; // harness
-// CHANGED (2026-12-08): the demo runs the page's "After" catalog as printed (app-ui.after.ts), so its undefined
-// z / Airport / Arrow show (QA-RULES §1). ./app-ui.ts (the same + 3 imports) stays as evidence only.
+// The page's "After" catalog (app-ui.after.ts), with the reader's Airport / Arrow and the `z` import ADDED
+// (owner decision 2026-12-08: migration page, the reader's own renderers).
 import { appUI } from "./app-ui.after"; // harness
 </script>
 
