@@ -20,8 +20,10 @@ Every clip is watched by a person before it is uploaded. Never review, score or 
 
 - Ports (never 3000 / 8000):
   - **5210**: frontend (Vite; doc: 5173, via --port); proxies /api to 8611
+  - **5211**: Vite for frontend/genui-components/ (Components and surfaces page only (React-sidebar page, Vue tab, own app); shares frontend/node_modules)
   - **8611**: Copilot Runtime (frontend/server.ts; doc: 8200, via RUNTIME_PORT): /api/copilotkit and one runtime per page under /api/pages/<page>
   - **8612**: Deep Agents (LangGraph JS dev server, backend/langgraph.json; doc: 8123, via --port / LANGGRAPH_DEPLOYMENT_URL), one graph per agent
+  - **8613**: Components and surfaces: the doc's own server.ts (frontend/genui-components/server.ts; doc: 8200), BuiltInAgent + TanStack AI
 - Keys: `OPENAI_API_KEY`, `CPK_INTELLIGENCE_API_KEY`. Names in `.env.example`; values in gitignored env files locally and GitHub secrets in CI. Never print or commit them.
 - Two Node servers: the Copilot Runtime (`frontend/server.ts`, one CopilotRuntime per page) and the LangGraph JS dev server (`backend/`, `createDeepAgent` graphs); the Vite app reaches the runtime through its dev proxy.
 - Every Deep Agent and BuiltInAgent runs on gpt-6-luna (`OPENAI_MODEL` default in `backend/src/shared.ts`).
