@@ -96,7 +96,7 @@ Set `transport: "markdown"`:
   </Tab>
 </Tabs>
 
-The provider sends the component schemas and a writing guide as context, and the agent writes the UI in its reply. See [Markdown mode](/claude-sdk-python/generative-ui/components/markdown-mode) for what the agent writes, how it streams, and how to build your own prompt.
+The provider sends the component schemas and a writing guide as context, and the agent writes the UI in its reply. See [Markdown mode](/deepagents/generative-ui/components/markdown-mode) for what the agent writes, how it streams, and how to build your own prompt.
 
 ## Only some agents [#only-some-agents]
 
@@ -135,6 +135,6 @@ The other agents get no catalog, no guide, and no `render_ui` tool.
 
 ## Cost in tokens [#cost-in-tokens]
 
-Each run carries the catalog and a guide. The guide has only the rules that your catalog needs, so a small catalog gets a short guide. The full standard catalog is the largest part. To keep runs small, drop the components that you do not need with [`omit`](/claude-sdk-python/generative-ui/components/standard-catalog#drop-components).
+Each run carries the catalog and a guide. The guide has only the rules that your catalog needs, so a small catalog gets a short guide. The full standard catalog is the largest part. To keep runs small, drop the components that you do not need with [`omit`](/deepagents/generative-ui/components/standard-catalog#drop-components).
 
 Your agent now gets the UI tools it needs, in the transport that fits it.

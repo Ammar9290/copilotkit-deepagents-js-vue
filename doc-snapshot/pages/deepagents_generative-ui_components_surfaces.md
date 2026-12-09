@@ -421,6 +421,6 @@ On every run, the agent gets:
 - The values the user typed into a surface. The agent cannot write over those values.
 - The operations that the runtime or the app (the browser, or the React Native app) rejected, with the reason, so the agent can fix them.
 
-To see the same data, open the **Surfaces** tab of the Generative UI pane in Inspector. If a surface stays empty, see [When something does not render](/claude-sdk-python/generative-ui/components#when-something-does-not-render).
+To see the same data, open the **Surfaces** tab of the Generative UI pane in Inspector. If a surface stays empty, see [When something does not render](/deepagents/generative-ui/components#when-something-does-not-render).
 
-Next: decide what the agent can render in a surface, with a [catalog](/claude-sdk-python/generative-ui/components/catalogs).
+Next: decide what the agent can render in a surface, with a [catalog](/deepagents/generative-ui/components/catalogs).

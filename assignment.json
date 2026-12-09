@@ -4,9 +4,9 @@
  "repo": "copilotkit-deepagents-js-vue",
  "docBase": "https://docs.copilotkit.ai/vue/deepagents/",
  "versions": {
-  "@copilotkit/vue": "1.91.0",
-  "@copilotkit/runtime": "1.91.0",
-  "@copilotkit/sdk-js": "1.91.0",
+  "@copilotkit/vue": "1.92.0",
+  "@copilotkit/runtime": "1.92.0",
+  "@copilotkit/sdk-js": "1.92.0",
   "deepagents": "1.17.1",
   "@langchain/langgraph": "1.7.7",
   "@langchain/langgraph-cli": "1.9.0",
@@ -398,7 +398,8 @@
    "status": "N/A",
    "findings": [],
    "notes": [
-    "Not tested (2026-12-07): needs a WebMCP-capable browser (document.modelContext), which CI lacks. Route /webmcp updated to the live doc code (OrderSearch.vue, webmcp.ts, App.vue :defaultWebMCPTools; DeleteOrder.tsx is React code on the Vue page, not mounted); not probed, not filmed."
+    "Not tested (2026-12-07): needs a WebMCP-capable browser (document.modelContext), which CI lacks. Route /webmcp updated to the live doc code (OrderSearch.vue, webmcp.ts, App.vue :defaultWebMCPTools; DeleteOrder.tsx is React code on the Vue page, not mounted); not probed, not filmed.",
+    "2026-12-09: page rewritten (HIGH code drift); it still needs Chrome 149+ with chrome://flags/#enable-webmcp-testing or an origin trial plus Chrome's Model Context Tool Inspector extension, which the CI/probe Chromium lacks -> still N/A, not filmed."
    ],
    "links": []
   },

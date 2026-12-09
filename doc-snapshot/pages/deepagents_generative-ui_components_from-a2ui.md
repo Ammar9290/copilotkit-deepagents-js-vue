@@ -4,7 +4,7 @@
 
 ## What is this? [#what-is-this]
 
-The `a2ui` provider option and `@copilotkit/a2ui-renderer` render A2UI v0.9 by default, with explicit A2UI 1.0 support in React: you build a catalog with `createCatalog`, and the agent streams a fixed or a generated schema into it. Components and surfaces is a separate A2UI 1.0 engine. The idea is the same: the agent writes operations, and the browser renders your components. The engine adds typed catalogs, the [standard catalog](/claude-sdk-python/generative-ui/components/standard-catalog), areas of the page as targets, two transports, dynamic values that compute in the browser, and functions the agent can call. This page maps one to the other.
+The `a2ui` provider option and `@copilotkit/a2ui-renderer` render A2UI v0.9 by default, with explicit A2UI 1.0 support in React: you build a catalog with `createCatalog`, and the agent streams a fixed or a generated schema into it. Components and surfaces is a separate A2UI 1.0 engine. The idea is the same: the agent writes operations, and the browser renders your components. The engine adds typed catalogs, the [standard catalog](/deepagents/generative-ui/components/standard-catalog), areas of the page as targets, two transports, dynamic values that compute in the browser, and functions the agent can call. This page maps one to the other.
 
 ## Use 1.0 with the React a2ui renderer [#use-10-with-the-react-a2ui-renderer]
 
@@ -94,7 +94,7 @@ const runtime = new CopilotRuntime({
 const runtime = new CopilotRuntime({ agents });
 ```
 
-The chat renders surfaces on its own. For an area of the page, mount [`<GenerativeUISurface id="...">`](/claude-sdk-python/generative-ui/components/surfaces), or `<copilot-generative-ui-surface>` in Angular. For an agent that cannot call tools, use the [markdown transport](/claude-sdk-python/generative-ui/components/markdown-mode). The agent keeps writing A2UI operations; see [Bindings and actions](#bindings-and-actions) for what changed in them.
+The chat renders surfaces on its own. For an area of the page, mount [`<GenerativeUISurface id="...">`](/deepagents/generative-ui/components/surfaces), or `<copilot-generative-ui-surface>` in Angular. For an agent that cannot call tools, use the [markdown transport](/deepagents/generative-ui/components/markdown-mode). The agent keeps writing A2UI operations; see [Bindings and actions](#bindings-and-actions) for what changed in them.
 
 ## Convert a custom catalog [#convert-a-custom-catalog]
 
@@ -216,9 +216,9 @@ What every app changes:
 
 What to change if you use them:
 
-- **Children** are `slots` (`{ children: "multiple" }`, `{ child: "single" }`) or `child()` / `childList()` inside the props schema, for example `tabs: z.array(z.object({ title: z.string(), child: child() }))`. See [Catalogs](/claude-sdk-python/generative-ui/components/catalogs).
-- **The basic catalog** is `extends: [standardUI]`. Drop components with `standardUI.omit([...])` and replace one with `overrides`; see [the standard catalog](/claude-sdk-python/generative-ui/components/standard-catalog#replace-a-component).
-- **Actions and app state** become `functions` with `useGenerativeUIFunction`, and `state` with `useGenerativeUIState`; in Angular, `registerGenerativeUIFunction` and `connectGenerativeUIState`. See [Connect app state and actions](/claude-sdk-python/generative-ui/components/state-and-actions).
+- **Children** are `slots` (`{ children: "multiple" }`, `{ child: "single" }`) or `child()` / `childList()` inside the props schema, for example `tabs: z.array(z.object({ title: z.string(), child: child() }))`. See [Catalogs](/deepagents/generative-ui/components/catalogs).
+- **The basic catalog** is `extends: [standardUI]`. Drop components with `standardUI.omit([...])` and replace one with `overrides`; see [the standard catalog](/deepagents/generative-ui/components/standard-catalog#replace-a-component).
+- **Actions and app state** become `functions` with `useGenerativeUIFunction`, and `state` with `useGenerativeUIState`; in Angular, `registerGenerativeUIFunction` and `connectGenerativeUIState`. See [Connect app state and actions](/deepagents/generative-ui/components/state-and-actions).
 
 Your renderers stay as they are, apart from the props they read: a bound prop arrives resolved, and a slot or a child reference arrives as a React node, or as a `GenerativeUIChildren` handle in Angular. In Vue, a slot arrives as a named slot, and a child reference as a `VNode`.
 
@@ -234,15 +234,15 @@ The engine takes A2UI 1.0 operations only. A v0.9 shape is rejected with a reaso
 | `"action": { "name": "buy", "context": { ... } }` | `"onClick": { "event": { "name": "buy", "userMessage": "Buy it", "context": { ... } } }` or `{ "functionCall": { "@call": "addToCart", "args": { ... } } }`       |
 | `"children": ["a", "b"]`                          | The same, or a template `{ "componentId": "row", "path": "/items" }` with `{ "@call": "@index" }` inside                                                          |
 | Validation in the agent                           | `"checks": [{ "condition": { "@call": "email", "args": { ... } }, "message": "..." }]`                                                                            |
-| An agent tool call per function                   | Not in this version: the agent cannot call renderer functions; see [Who may call a function](/claude-sdk-python/generative-ui/components/catalogs#who-may-call-a-function) |
+| An agent tool call per function                   | Not in this version: the agent cannot call renderer functions; see [Who may call a function](/deepagents/generative-ui/components/catalogs#who-may-call-a-function) |
 
-A2UI 1.0 has no arithmetic. CopilotKit adds `calc` and `series` as catalog functions, listed like the others. Another A2UI client that does not have them rejects the call. It does not render a wrong value. See [Compute values in the browser](/claude-sdk-python/generative-ui/components/state-and-actions#compute-values-in-the-browser).
+A2UI 1.0 has no arithmetic. CopilotKit adds `calc` and `series` as catalog functions, listed like the others. Another A2UI client that does not have them rejects the call. It does not render a wrong value. See [Compute values in the browser](/deepagents/generative-ui/components/state-and-actions#compute-values-in-the-browser).
 
 ## What the agent receives [#what-the-agent-receives]
 
 A click on an `{ "event" }` action becomes a visible user message: the `userMessage`, then the context as lines. The run also carries the A2UI action message. It has `name`, `surfaceId`, `sourceComponentId`, `timestamp`, `userMessage`, and `context`. It is in `forwardedProps.copilotkit.ui.metadata.extensions.copilotkit_action`. To read it, call `envelopeToManifest` from `@copilotkit/shared` and use `action`. A second click while the agent runs is dropped, so a double click does not start two runs.
 
-The agent cannot call renderer functions in this version: a `callRendererFunction` operation is rejected with a reason, and the prompts do not mention it. See [Who may call a function](/claude-sdk-python/generative-ui/components/catalogs#who-may-call-a-function).
+The agent cannot call renderer functions in this version: a `callRendererFunction` operation is rejected with a reason, and the prompts do not mention it. See [Who may call a function](/deepagents/generative-ui/components/catalogs#who-may-call-a-function).
 
 ## What changes in markdown mode [#what-changes-in-markdown-mode]
 
@@ -252,7 +252,7 @@ In the tool transport, the browser renders what the agent wrote. In the markdown
 - **Informational cards lose their box.** A `Card` with no control inside it (no button, input or form) becomes a `variant: "section"`: a heading plus content. A card with a control keeps its box.
 - **A new fence with the same `surfaceId`** in the same reply changes the surface in place; in a later reply it makes a new chat surface.
 
-See [Markdown mode](/claude-sdk-python/generative-ui/components/markdown-mode).
+See [Markdown mode](/deepagents/generative-ui/components/markdown-mode).
 
 ## Support matrix [#support-matrix]
 

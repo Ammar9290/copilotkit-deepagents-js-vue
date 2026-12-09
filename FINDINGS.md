@@ -2,7 +2,7 @@
 
 Open doc defects for https://docs.copilotkit.ai/vue/deepagents (Vue selected, agent built with LangChain Deep Agents in TypeScript), found by following each page verbatim in this harness. Statuses come from the team QA doc. Numbers are stable IDs (code cites `FINDINGS.md #N`); gaps are removed findings.
 
-Stack: `@copilotkit/vue` 1.91.0, `@copilotkit/runtime` 1.91.0, `@copilotkit/sdk-js` 1.91.0, `deepagents` 1.17.1, `@langchain/langgraph` 1.7.7, `@langchain/langgraph-cli` 1.9.0, `vue` 3.5.47, Vite 8 · every agent on `gpt-6-luna` · Node 24.19.0, npm 11.17.0 · Microsoft Windows 11 Pro · docs https://docs.copilotkit.ai/vue/deepagents, snapshot 2026-11-12 in `doc-snapshot/`. CI installs npm `latest` CopilotKit each run.
+Stack: `@copilotkit/vue` 1.92.0, `@copilotkit/runtime` 1.92.0, `@copilotkit/sdk-js` 1.92.0, `deepagents` 1.17.1, `@langchain/langgraph` 1.7.7, `@langchain/langgraph-cli` 1.9.0, `vue` 3.5.47, Vite 8 · every agent on `gpt-6-luna` · Node 24.19.0, npm 11.17.0 · Microsoft Windows 11 Pro · docs https://docs.copilotkit.ai/vue/deepagents, snapshot 2026-11-12 in `doc-snapshot/`. CI installs npm `latest` CopilotKit each run.
 
 ## Dev blockers (seen with `vite` and normal use of the page)
 

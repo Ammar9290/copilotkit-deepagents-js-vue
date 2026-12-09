@@ -449,7 +449,7 @@ An event matches the function with its name, or the name without `on`: `onAddToC
 
 ### Who may call a function [#who-may-call-a-function]
 
-Only your UI can call a function. In this version, the agent cannot call it. To declare `allowedCallers` and `returnType` for the catalog export, see [Who may call a function](/claude-sdk-python/generative-ui/components/catalogs#who-may-call-a-function).
+Only your UI can call a function. In this version, the agent cannot call it. To declare `allowedCallers` and `returnType` for the catalog export, see [Who may call a function](/deepagents/generative-ui/components/catalogs#who-may-call-a-function).
 
 ## Send a click to the agent [#send-a-click-to-the-agent]
 

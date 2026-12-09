@@ -60,4 +60,19 @@ What each `drift.mjs --sync` took into the snapshot (newest first).
 
 ## 2026-12-08 (https://docs.copilotkit.ai/deepagents/generative-ui/components/markdown-mode)
 
+## 2026-12-09 (nav)
+
+- sidebar: added /vue/deepagents/inspector, /vue/deepagents/vs-code-extension; removed none
+
+## 2026-12-09 (webmcp, inspector, https://docs.copilotkit.ai/deepagents/generative-ui/components/catalogs, https://docs.copilotkit.ai/deepagents/generative-ui/components/from-a2ui, https://docs.copilotkit.ai/deepagents/generative-ui/components/standard-catalog, https://docs.copilotkit.ai/deepagents/generative-ui/components/state-and-actions, https://docs.copilotkit.ai/deepagents/generative-ui/components/surfaces, https://docs.copilotkit.ai/deepagents/generative-ui/components/transports)
+
+- webmcp: HIGH code, structure (+113 / -127)
+- https://docs.copilotkit.ai/deepagents/generative-ui/components/from-a2ui: LOW prose (+9 / -9)
+- https://docs.copilotkit.ai/deepagents/generative-ui/components/standard-catalog: LOW prose (+11 / -11)
+- inspector: LOW prose (+11 / -6)
+- https://docs.copilotkit.ai/deepagents/generative-ui/components/state-and-actions: LOW prose (+1 / -1)
+- https://docs.copilotkit.ai/deepagents/generative-ui/components/catalogs: LOW prose (+4 / -4)
+- https://docs.copilotkit.ai/deepagents/generative-ui/components/transports: LOW prose (+2 / -2)
+- https://docs.copilotkit.ai/deepagents/generative-ui/components/surfaces: LOW prose (+2 / -2)
+
 - https://docs.copilotkit.ai/deepagents/generative-ui/components/markdown-mode: HIGH code, banner (+3 / -3)

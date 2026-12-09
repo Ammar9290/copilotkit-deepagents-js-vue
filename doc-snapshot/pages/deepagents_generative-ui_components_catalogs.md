@@ -282,7 +282,7 @@ Then give it to the provider:
     }
     ```
 
-    `ShopScreen` is your own screen. It shows the surfaces with `GenerativeUIActivity`, in a message list like the `ChatScreen` of [Try it](/claude-sdk-python/generative-ui/components#try-it), or with `GenerativeUISurface` in a named area of the screen.
+    `ShopScreen` is your own screen. It shows the surfaces with `GenerativeUIActivity`, in a message list like the `ChatScreen` of [Try it](/deepagents/generative-ui/components#try-it), or with `GenerativeUISurface` in a named area of the screen.
   </Tab>
   <Tab value="Vue">
     ```vue
@@ -302,7 +302,7 @@ The `id` names the catalog. Use a versioned id, for example `acme/shop@1`.
 - `props`: the schema of the props that the agent sets.
 - `slots`: props that hold child components. `"single"` takes one child, and `"multiple"` takes a list.
 - A child reference inside the props schema: mark a prop with `child()` or `childList()` from `@copilotkit/react-core/v2/generative-ui` (in Angular, from `@copilotkit/angular/generative-ui`; on React Native, from `@copilotkit/react-native/generative-ui`; in Vue, from `@copilotkit/vue/v2/generative-ui`), anywhere in the schema, for example `tabs: z.array(z.object({ title: z.string(), child: child() }))`. The engine renders the referenced components and your component receives them in place of the ids, as React nodes, as Angular `GenerativeUIChildren` handles, or as Vue `VNode`s that you render with `<component :is>`. This is how A2UI 1.0 marks references (`ComponentId`, `ChildList`); `slots` stays for the plain top-level case. `child()` and `childList()` return zod 3 schemas, so write a schema that uses them with zod 3: a zod 4 `z.object` that holds one throws when the catalog module loads ("expected a Zod schema"). With zod `^3.25` installed, `import { z } from "zod"` is zod 3; with zod 4, import it from `"zod/v3"`. The React Native setup installs zod 3.
-- `events`, `bind`, and `writable`: actions, app state, and inputs. See [Connect app state and actions](/claude-sdk-python/generative-ui/components/state-and-actions).
+- `events`, `bind`, and `writable`: actions, app state, and inputs. See [Connect app state and actions](/deepagents/generative-ui/components/state-and-actions).
 
 Next to `id` and `component`, each component that the agent writes can carry the A2UI 1.0 envelope:
 
@@ -448,7 +448,7 @@ These work: zod 3.25 or later, zod 4.2 or later, ArkType, and Valibot with `@val
   </Tab>
 </Tabs>
 
-A name can come from one catalog only. Two components named `Card` throw an error when the app loads. To replace a standard component, use [overrides](/claude-sdk-python/generative-ui/components/standard-catalog#replace-a-component).
+A name can come from one catalog only. Two components named `Card` throw an error when the app loads. To replace a standard component, use [overrides](/deepagents/generative-ui/components/standard-catalog#replace-a-component).
 
 ## Export the catalog for other A2UI tools [#export-the-catalog-for-other-a2ui-tools]
 
@@ -561,4 +561,4 @@ The agent gets each component with its description and the props that it can set
 
 To see this list, open the **Catalog** tab of the Generative UI pane in Inspector. It groups the components by the catalog that declared them, so you can see what `extends` added.
 
-Next: start from the [standard catalog](/claude-sdk-python/generative-ui/components/standard-catalog), then add your own components on top.
+Next: start from the [standard catalog](/deepagents/generative-ui/components/standard-catalog), then add your own components on top.
