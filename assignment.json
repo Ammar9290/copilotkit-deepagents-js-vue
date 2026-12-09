@@ -520,7 +520,8 @@
    "excluded": "Backend sidebar section (QA-RULES §9)",
    "findings": [],
    "notes": [
-    "Not tested: Backend section (QA-RULES §9). Route kept in the app."
+    "Not tested: Backend section (QA-RULES §9). Route kept in the app.",
+    "2026-12-09: page removed from the docs (404)."
    ],
    "links": [],
    "retired": "doc page removed 2026-12-02"
